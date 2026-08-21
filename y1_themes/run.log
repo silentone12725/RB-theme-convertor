@@ -1,0 +1,1511 @@
+Fetching theme list from rockbox.org …
+  Found 743 themes at 320×240.
+Processing 743 themes → y1_themes/
+
+Downloading ZIPs (6 threads) …
+  [   1/743] MiPod-nfo                                7KB
+  [   2/743] MiPod-art1st90                           10KB
+  [   4/743] Iris Night                               137KB
+  [   6/743] Iris                                     137KB
+  [   3/743] Iris Morning                             137KB
+  [   5/743] Iris Dawn                                137KB
+  [  10/743] sakuraa                                  134KB
+  [  11/743] sakuraaa                                 134KB
+  [  14/743] iFLX 1.1                                 107KB
+  [  13/743] Bookshelf                                220KB
+  [  12/743] DAP-393                                  380KB
+  [  15/743] iFLX                                     123KB
+  [  18/743] Widepod 2                                304KB
+  [  16/743] RockDSi                                  92KB
+  [  19/743] crowPod                                  1570KB
+  [  21/743] SNESPOD                                  18KB
+  [  22/743] Minecraft (Nether Biome Edition)         290KB
+  [  20/743] Jive_mono (v2) mod                       336KB
+  [  23/743] Minecraft (Plains Biome Edition)         291KB
+  [  25/743] RatPod                                   1266KB
+  [  26/743] rockboxCJK                               1131KB
+  [  27/743] Nuevo.Terminal                           6KB
+  [   8/743] carbon_plus_BigAA_unicode_Dark           14859KB
+  [  29/743] entune_audio_ext_font                    2296KB
+  [  30/743] entune_audio                             138KB
+  [  31/743] Jive_blue                                452KB
+  [  32/743] Jive_mono                                416KB
+  [   7/743] carbon_plus_BigAA_unicode_bright         14852KB
+  [  34/743] SNAZZPKT                                 125KB
+  [  33/743] minimal_RTCsync                          320KB
+  [  36/743] Breezepod Dark                           611KB
+  [  35/743] Rainbow Icons                            472KB
+  [  38/743] FleshAndBones                            21KB
+  [  37/743] Breezepod Light                          615KB
+  [   9/743] Themify                                  4491KB
+  [  41/743] GreyT5                                   282KB
+  [  42/743] NeonGrey2                                141KB
+  [  43/743] SnartyInter                              610KB
+  [  44/743] SlateyPod5                               259KB
+  [  45/743] iPone                                    123KB
+  [  46/743] SnaryGrey                                89KB
+  [  39/743] Obsede' minimal                          9365KB
+  [  48/743] dst                                      1597KB
+  [  49/743] dst_dark                                 1597KB
+  [  50/743] iMMX Inverted                            43KB
+  [  51/743] SNARTYNEON                               89KB
+  [  47/743] digitalRedux                             1677KB
+  [  28/743] Obsede' 2                                4780KB
+  [  52/743] bunnyPod                                 413KB
+  [  55/743] draingang iClassic                       187KB
+  [  53/743] MOTHERBOARD                              48KB
+  [  56/743] YourChoice                               61KB
+  [  54/743] SNARTYMONO                               89KB
+  [  57/743] Neon3                                    205KB
+  [  58/743] 1ST_GEN_REMIX                            11KB
+  [  60/743] BACKBONE                                 14KB
+  [  62/743] OSSA                                     13KB
+  [  61/743] SNAZZA                                   92KB
+  [  17/743] LookAtMe                                 8292KB
+  [  59/743] CrazyBit Mono                            1763KB
+  [  65/743] Snappy                                   50KB
+  [  66/743] Wii_menu (Updated!)                      47KB
+  [  67/743] Wii_menu                                 44KB
+  [  63/743] Radius - Dark                            1454KB
+  [  69/743] Minecraft (Cherry Biome Edition)         352KB
+  [  71/743] SNARTX                                   92KB
+  [  72/743] Pixel Computer                           427KB
+  [  70/743] Nether                                   524KB
+  [  73/743] The Letter                               81KB
+  [  40/743] Cover240                                 9802KB
+  [  75/743] Cyan                                     186KB
+  [  76/743] Rainbow Icons v1.1                       475KB
+  [  64/743] Radius - Light                           1476KB
+  [  78/743] OneBit_OLED                              824KB
+  [  80/743] XP                                       602KB
+  [  81/743] SNAZZx90                                 53KB
+  [  82/743] SNARTY                                   98KB
+  [  83/743] FreshOS                                  131KB
+  [  74/743] Walkman Sports                           3792KB
+  [  84/743] OneBit_VFD                               854KB
+  [  85/743] OMNIBIT-X                                854KB
+  [  87/743] OneBit_iRiver                            855KB
+  [  86/743] OneBit_GEIGER                            855KB
+  [  88/743] OneBit_VFD_ALT                           854KB
+  [  89/743] OneBit_Mono                              853KB
+  [  90/743] OneBitMono_2                             853KB
+  [  91/743] One_Bit_VFD                              853KB
+  [  68/743] Vintage Cassette                         5839KB
+  [  92/743] OneBit_TRYPOD_2                          854KB
+  [  93/743] OneBit_TRYPOD_ALT                        854KB
+  [  94/743] OneBit_TRYPOD                            854KB
+  [  95/743] OneBit_TO_VFD                            854KB
+  [  97/743] OneBit_PO_VFD                            854KB
+  [  96/743] OneBit_RED_VFD                           854KB
+  [  99/743] OneBit_OP_VFD                            854KB
+  [  98/743] OneBit_PG_VFD                            854KB
+  [ 100/743] OneBit_Hal-9000_VFD                      854KB
+  [ 101/743] OneBit_GP_VFD                            854KB
+  [ 102/743] OneBit_DOJ_VFD                           854KB
+  [  79/743] Satellite                                15411KB
+  [ 103/743] OneBit_BLEU_VFD                          854KB
+  [ 105/743] poppet                                   38KB
+  [ 107/743] teppop                                   38KB
+  [ 106/743] teppopaa                                 169KB
+  [ 108/743] OP_1                                     13KB
+  [ 104/743] poppetaa                                 169KB
+  [ 109/743] Crunchy                                  4KB
+  [ 110/743] SKIDMARK                                 94KB
+  [ 113/743] Die Bahn                                 7KB
+  [ 112/743] SNAZZ3                                   91KB
+  [ 114/743] Portel 2                                 85KB
+  [ 111/743] Orbit                                    373KB
+  [DL FAIL] Horizon: ('Connection broken: IncompleteRead(12311122 bytes read, 728505 more expected)', IncompleteRead(12311122 bytes read, 728505 more expected))
+  [  24/743] Horizon                                  FAIL
+  [ 118/743] SNAZZY                                   99KB
+  [ 120/743] NeonGreyMOD                              171KB
+  [ 117/743] OneBit VFD                               787KB
+  [ 119/743] SNAZZ2                                   92KB
+  [ 122/743] SNAZZ                                    117KB
+  [ 124/743] BONES                                    13KB
+  [ 125/743] win95_wide_edition                       34KB
+  [ 123/743] SPAZZ                                    117KB
+  [ 115/743] WMP11                                    900KB
+  [ 126/743] iPodOS (WPS only)                        337KB
+  [ 116/743] OneBit Monochrome                        792KB
+  [ 129/743] win95                                    43KB
+  [ 127/743] SlateyPod4                               153KB
+  [ 128/743] Slatey5                                  220KB
+  [ 131/743] SlateyPod3                               152KB
+  [ 130/743] win95 (FIXED! works with installer)      43KB
+  [ 134/743] retroTapeFixed                           154KB
+  [ 135/743] Interpod 2                               353KB
+  [ 132/743] Slatey4                                  220KB
+  [ 136/743] Widenight                                310KB
+  [ 139/743] GreyT4                                   166KB
+  [ 140/743] Dolcemente2                              264KB
+  [ 138/743] Oni                                      113KB
+  [ 121/743] digitalReduxDetox                        2876KB
+  [ 141/743] NeonGrey                                 166KB
+  [ 143/743] SlateyPod                                155KB
+  [ 144/743] Dolcemente                               187KB
+  [ 137/743] Widepod                                  313KB
+  [ 142/743] SlateyPod2                               155KB
+  [ 146/743] Neon2                                    209KB
+  [ 145/743] GreyT3                                   173KB
+  [ 148/743] Slatey                                   225KB
+  [ 149/743] Slatey2                                  228KB
+  [ 150/743] ModernBox                                326KB
+  [ 151/743] Neon                                     418KB
+  [ 147/743] Slatey3                                  224KB
+  [  77/743] Obsede'                                  6189KB
+  [ 133/743] ipodmod3blkFixed                         2915KB
+  [ 156/743] Interpod                                 432KB
+  [ 157/743] Nightpod                                 431KB
+  [ 159/743] GreyPod3                                 305KB
+  [ 158/743] ASH5                                     273KB
+  [ 160/743] ASH4                                     69KB
+  [ 161/743] GreyPod2                                 100KB
+  [ 162/743] GreyPod                                  45KB
+  [ 163/743] ASH3                                     16KB
+  [ 165/743] ASH2                                     10KB
+  [ 166/743] iPodMod3Blk                              119KB
+  [ 164/743] Ash2a                                    14KB
+  [ 167/743] redux m3k                                50KB
+  [ 168/743] InfoMatrix-v2                            186KB
+  [ 169/743] iPod reFresh Four                        447KB
+  [ 170/743] iPod reFresh Three                       408KB
+  [ 171/743] iPod reFresh Two                         566KB
+  [ 173/743] FarbeEin2                                147KB
+  [ 174/743] ThemeThree                               90KB
+  [ 153/743] adwaitapod Simplified                    15145KB
+  [ 176/743] GrunEin                                  147KB
+  [ 175/743] icsstyle320                              190KB
+  [ 177/743] iRB_Video                                137KB
+  [ 178/743] iRB_Modern                               219KB
+  [ 180/743] Rust                                     171KB
+  [ 181/743] wavy                                     52KB
+  [ 182/743] Bluet2                                   79KB
+  [ 179/743] iRB_Classic                              274KB
+  [ 183/743] Redt                                     125KB
+  [ 184/743] MacClassicCol                            30KB
+  [ 185/743] Greent2                                  80KB
+  [ 186/743] revel                                    43KB
+  [ 172/743] iPod reFresh One                         679KB
+  [ 187/743] BigInfoAA 320x240                        390KB
+  [ 188/743] AMusicPod dark                           231KB
+  [ 154/743] adwaitapod dark                          12421KB
+  [ 190/743] iRetro                                   91KB
+  [ 193/743] bluesands                                47KB
+  [ 189/743] AMusicPod                                235KB
+  [ 194/743] Desert Sands                             16KB
+  [ 192/743] PI3                                      180KB
+  [ 195/743] Alt2p tuned to perfection                16KB
+  [ 196/743] emandem                                  129KB
+  [ 191/743] PI5                                      529KB
+  [ 198/743] haZZard2020                              161KB
+  [ 197/743] ColourWabbie                             692KB
+  [ 202/743] Generic Blue                             60KB
+  [ 203/743] Generic Green                            39KB
+  [ 204/743] PodcastInfoTheme                         58KB
+  [ 205/743] Wisp320                                  202KB
+  [ 200/743] Sugaryellow320                           274KB
+  [ 207/743] Neu320                                   45KB
+  [ 152/743] adwaitapod dark Simplified               15131KB
+  [ 206/743] MacClassic320                            285KB
+  [ 201/743] Sugarblue320                             270KB
+  [ 210/743] Grn320                                   651KB
+  [ 212/743] mind320                                  44KB
+  [ 199/743] iVideoDark                               653KB
+  [ 213/743] iMMXX                                    6KB
+  [ 214/743] contrast320                              37KB
+  [ 215/743] zezayer                                  18KB
+  [ 209/743] Fsc320                                   840KB
+  [ 208/743] FP_2020                                  476KB
+  [ 217/743] Cassette Pod                             91KB
+  [ 220/743] ReBalanced320                            11KB
+  [ 219/743] NewMetal7G                               121KB
+  [ 211/743] Pro320                                   712KB
+  [ 216/743] DarkGlass320                             131KB
+  [ 221/743] IL2P                                     92KB
+  [ 222/743] ART in Silver                            69KB
+  [ 223/743] Boombox2                                 243KB
+  [ 218/743] Debalanced                               175KB
+  [ 225/743] bill-2020                                341KB
+  [ 227/743] C2B                                      116KB
+  [ 228/743] InfoMatrix-Classic                       24KB
+  [ 226/743] Circular                                 564KB
+  [ 229/743] C5                                       207KB
+  [ 232/743] C8                                       251KB
+  [ 224/743] bill-2020-REV1                           341KB
+  [ 234/743] IL2                                      81KB
+  [ 235/743] poanyc_blue                              1KB
+  [ 230/743] C3                                       245KB
+  [ 231/743] C6                                       323KB
+  [ 233/743] Cute                                     74KB
+  [ 238/743] Contours                                 88KB
+  [ 236/743] FP_london2                               313KB
+  [ 240/743] Greyt2                                   86KB
+  [ 242/743] Apl_Inspirat_320                         64KB
+  [ 244/743] iPodMod2                                 114KB
+  [ 243/743] iPodMod2 Theme                           114KB
+  [ 241/743] FACT75RB                                 448KB
+  [ 237/743] bill-2019                                244KB
+  [ 245/743] AbsoluteBlack320                         42KB
+  [ 247/743] Aero                                     66KB
+  [ 246/743] Vaders                                   70KB
+  [ 249/743] AeroG                                    60KB
+  [ 248/743] AeroY                                    59KB
+  [ 239/743] Tape_Deck                                378KB
+  [ 253/743] PodBlue                                  6KB
+  [ 250/743] E200_Steel_2.1 (320x240)                 142KB
+  [ 252/743] Glassy Chocolate                         346KB
+  [ 256/743] RBx                                      36KB
+  [ 255/743] RBxB                                     34KB
+  [ 251/743] Air_Broken2                              248KB
+  [ 257/743] BlackNGreen_Glass                        62KB
+  [ 259/743] Simple_Blue                              77KB
+  [ 258/743] BlacknBlue_Glass_2                       73KB
+  [ 254/743] Magnolia                                 363KB
+  [ 260/743] Rockblack                                165KB
+  [ 264/743] Glassy Purple                            251KB
+  [ 263/743] TwoForty4                                225KB
+  [ 266/743] muchinfo                                 4KB
+  [ 261/743] NewMetal7                                208KB
+  [ 268/743] Sky                                      265KB
+  [ 267/743] Interstellar                             291KB
+  [ 269/743] Purple_Glow_V3                           39KB
+  [ 265/743] FP_Chicago                               220KB
+  [ 270/743] Red_Glow_V3                              54KB
+  [ 273/743] Sliders                                  56KB
+  [ 262/743] AroundtheLake                            620KB
+  [ 271/743] yellow_maple                             318KB
+  [ 272/743] red_leaves                               429KB
+  [ 274/743] SlidersInv                               68KB
+  [ 276/743] BlackNRed                                45KB
+  [ 278/743] NewCatcherWT                             24KB
+  [ 277/743] BlackNGreen                              41KB
+  [ 281/743] blue_sea                                 175KB
+  [ 279/743] TwoForty3                                230KB
+  [ 275/743] Green_circuit                            276KB
+  [ 280/743] material_design 320x240                  265KB
+  [ 284/743] Glassy Multi                             302KB
+  [ 283/743] yellow_rose                              344KB
+  [ 282/743] pink_petal                               303KB
+  [ 285/743] GlassyCircuit                            339KB
+  [ 288/743] Greyt                                    50KB
+  [ 289/743] boxes 2                                  35KB
+  [ 287/743] FP_Wave2                                 409KB
+  [ 290/743] NewCatcherWP                             24KB
+  [ 291/743] LCARS4                                   103KB
+  [ 292/743] NewCatcherBG                             23KB
+  [ 286/743] FP_Paris                                 434KB
+  [ 295/743] NewCatcherWG                             24KB
+  [ 296/743] NewCatcherWR                             24KB
+  [ 294/743] FlowB                                    123KB
+  [ 297/743] NewCatcherBB                             23KB
+  [ 298/743] NewCatcherWB                             24KB
+  [ 299/743] NewCatcherBA                             23KB
+  [ 293/743] Flow                                     149KB
+  [ 300/743] NewCatcherRB                             22KB
+  [ 301/743] NewCatcherBlack                          26KB
+  [ 302/743] TerminalTwo                              4KB
+  [ 307/743] EightV1.2E                               12KB
+  [ 306/743] (Not) Gray                               82KB
+  [ 309/743] EightV1.2C                               12KB
+  [ 303/743] haZZard (updated)                        324KB
+  [ 305/743] scenicpod                                403KB
+  [ 308/743] EightV1.2D                               12KB
+  [ 310/743] EightV1.2B                               12KB
+  [ 311/743] EightV1.2A                               12KB
+  [ 314/743] x8-2                                     4KB
+  [ 304/743] Pictures                                 631KB
+  [ 316/743] Redux (128x160)                          28KB
+  [ 312/743] FP_London                                369KB
+  [ 315/743] Narush                                   143KB
+  [ 319/743] Kyo_Rocked_320                           64KB
+  [ 313/743] FP_Shanghai                              419KB
+  [ 317/743] LeBoillium_320x240                       307KB
+  [ 318/743] GkTxTg                                   171KB
+  [ 321/743] Electric Bars Of Colour 320              147KB
+  [ 320/743] carbon_plus_alt                          287KB
+  [ 325/743] TwoForty2                                257KB
+  [ 322/743] BlueTheme                                75KB
+  [ 323/743] Fuzion_Light (320x240)                   150KB
+  [ 327/743] Blackboard                               183KB
+  [ 328/743] Lavenia-Reincarnation                    194KB
+  [ 326/743] NewMetal4                                257KB
+  [ 329/743] Plastic                                  197KB
+  [ 332/743] breeze                                   27KB
+  [ 324/743] TwoForty2a                               238KB
+  [ 333/743] slant reborn                             44KB
+  [ 330/743] NewMetal3                                260KB
+  [ 334/743] PlainSimple                              25KB
+  [ 337/743] Frostbox Purple                          47KB
+  [ 331/743] BrushedGold320                           298KB
+  [ 336/743] beebox320                                125KB
+  [ 338/743] Redux (220x176)                          62KB
+  [ 339/743] Smooth2                                  25KB
+  [ 340/743] AArdvark2                                22KB
+  [ 341/743] Air Black 2                              260KB
+  [ 344/743] Air 320 Yellow                           129KB
+  [ 342/743] ART in Green 320x240                     99KB
+  [ 345/743] ART in Blue 320x240                      103KB
+  [ 347/743] BlackOnGreen2C                           51KB
+  [ 343/743] ART in Red 320x240                       116KB
+  [ 335/743] IBLike                                   319KB
+  [ 348/743] HiPodDarkNotNano                         29KB
+  [ 349/743] AirBlack                                 193KB
+  [ 346/743] AberrockV2                               548KB
+  [ 350/743] air320                                   370KB
+  [ 155/743] adwaitapod                               12435KB
+  [ 355/743] Alternative2                             33KB
+  [ 354/743] Alternative2p                            33KB
+  [ 351/743] Air White                                194KB
+  [ 353/743] Air 320 Turquoise                        194KB
+  [ 352/743] Air Yellow 2                             209KB
+  [ 356/743] Smooth                                   7KB
+  [ 361/743] SilverWabbie320                          73KB
+  [ 358/743] AirGreen                                 149KB
+  [ 360/743] Sentinel320                              297KB
+  [ 362/743] DancePuffDuo                             5KB
+  [ 364/743] HandScribbleArt320                       23KB
+  [ 359/743] CabbieV7BW                               148KB
+  [ 363/743] Crisp                                    316KB
+  [ 357/743] AirWhite2                                135KB
+  [ 365/743] GkTxT_g                                  232KB
+  [ 368/743] WhiteAndGrey                             77KB
+  [ 366/743] GoldRush                                 138KB
+  [ 367/743] water_paper                              156KB
+  [ 369/743] Redline                                  131KB
+  [ 370/743] CNI_Silver                               45KB
+  [ 371/743] Rhombic-Gold                             151KB
+  [ 374/743] Colours9                                 13KB
+  [ 375/743] rockit-lb                                40KB
+  [ 376/743] CNI Aquamarine [fixed]                   39KB
+  [ 377/743] alternative2r                            33KB
+  [ 372/743] Rhombic-Red                              145KB
+  [ 373/743] Rhombic-Green                            158KB
+  [ 382/743] CudaBlue320                              38KB
+  [ 378/743] Planet                                   406KB
+  [ 381/743] Lightning                                269KB
+  [ 385/743] Failsafe Extended                        17KB
+  [ 380/743] CudaRed320                               38KB
+  [ 384/743] RED320                                   176KB
+  [ 379/743] Tubes                                    46KB
+  [ 389/743] CabbieV9ZB                               51KB
+  [ 387/743] Forest                                   263KB
+  [ 386/743] SeaSky                                   217KB
+  [ 383/743] Road                                     432KB
+  [ 391/743] Woods                                    179KB
+  [ 392/743] Beansprout                               155KB
+  [ 390/743] FP_GoldenLandscape                       303KB
+  [DL FAIL] Peakcolour: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+  [ 397/743] Peakcolour                               FAIL
+  [ 388/743] Drop                                     390KB
+  [ 396/743] styleblue320                             11KB
+  [ 394/743] Simplex                                  144KB
+  [ 395/743] CabbieV8W                                362KB
+  [ 393/743] Film                                     54KB
+  [ 400/743] Sudan For 3.13                           315KB
+  [ 401/743] DroidMaterial_Brown                      62KB
+  [ 403/743] BlueOnBlack2C                            51KB
+  [ 398/743] Friskys3B                                377KB
+  [ 404/743] BlueOnBlack2V                            50KB
+  [ 399/743] Friskys3                                 196KB
+  [ 405/743] CrillumB                                 73KB
+  [ 408/743] BlueOnBlack                              49KB
+  [ 406/743] Rockster320                              27KB
+  [ 407/743] OrangeOnBlack                            46KB
+  [ 410/743] RedOnWhite                               28KB
+  [ 409/743] Rockbox Blue                             27KB
+  [ 411/743] MinimalY                                 31KB
+  [ 412/743] GreenOnBlack                             45KB
+  [ 402/743] GoldY                                    258KB
+  [ 416/743] Clean_Light                              19KB
+  [ 415/743] SilverPurple320                          169KB
+  [ 417/743] Sport_X320                               88KB
+  [ 414/743] SilverOrange320                          165KB
+  [ 418/743] GreenOnWhite                             45KB
+  [ 419/743] Brass Monkey                             66KB
+  [ 420/743] Exit2                                    11KB
+  [ 421/743] KyoRockedOrange                          48KB
+  [ 413/743] SilverGreen320                           162KB
+  [ 423/743] KyoRockedGreen                           48KB
+  [ 422/743] kyrockedblue                             54KB
+  [ 424/743] Colours4                                 10KB
+  [ 425/743] ReduxReduxColour                         162KB
+  [ 428/743] Rockboxed_plus                           6KB
+  [ 427/743] Dark_lines2                              54KB
+  [DL FAIL] Nexus: 400 Client Error: Bad Request for url: https://themes.rockbox.org//themes/320x240/nexus/Nexus.zip
+  [ 429/743] Nexus                                    FAIL
+  [ 431/743] GreenOnGreen                             85KB
+  [DL FAIL] HOLOlike: 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=2601
+  [ 433/743] HOLOlike                                 FAIL
+  [ 430/743] Colours2                                 8KB
+  [ 426/743] Digital2                                 121KB
+  [DL FAIL] BlueSteel: 400 Client Error: Bad Request for url: https://themes.rockbox.org//themes/320x240/bluesteel/BlueSteel.zip
+  [ 432/743] BlueSteel                                FAIL
+  [DL FAIL] Jack: 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=2597
+  [ 435/743] Jack                                     FAIL
+  [DL FAIL] Frostbox Green (V2.3): 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=2598
+  [ 434/743] Frostbox Green (V2.3)                    FAIL
+  [DL FAIL] KratoJet: 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=2593
+  [ 438/743] KratoJet                                 FAIL
+  [DL FAIL] FrostBox V2.2: 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=2596
+  [ 436/743] FrostBox V2.2                            FAIL
+  [DL FAIL] Frostbox red: 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=2595
+  [ 437/743] Frostbox red                             FAIL
+  [DL FAIL] CabbieV7Y: 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=2589
+  [DL FAIL] carbon_plus_320x240: 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=2592
+  [ 439/743] carbon_plus_320x240                      FAIL
+  [DL FAIL] GkTxT (revised): 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=2590
+  [ 442/743] CabbieV7Y                                FAIL
+  [DL FAIL] Vergina_Sun: 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=2591
+  [ 441/743] GkTxT (revised)                          FAIL
+  [ 440/743] Vergina_Sun                              FAIL
+  [DL FAIL] IBLike2: 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=2584
+  [ 444/743] IBLike2                                  FAIL
+  [DL FAIL] Winterdark: 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=2587
+  [ 443/743] Winterdark                               FAIL
+  [DL FAIL] Demon: 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=2578
+  [ 446/743] Demon                                    FAIL
+  [DL FAIL] Tenebre: 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=2577
+  [DL FAIL] iPodModBlack: 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=2576
+  [DL FAIL] prepod: 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=2580
+  [ 448/743] iPodModBlack                             FAIL
+  [ 447/743] Tenebre                                  FAIL
+  [ 445/743] prepod                                   FAIL
+  [DL FAIL] LowerThirds320: 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=2575
+  [ 449/743] LowerThirds320                           FAIL
+  [DL FAIL] Green Glow: 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=2574
+  [ 450/743] Green Glow                               FAIL
+  [DL FAIL] CabbieV7B: 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=2568
+  [ 454/743] CabbieV7B                                FAIL
+  [DL FAIL] Medieval 320x240: 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=2573
+  [DL FAIL] BrushedMetal_Alt: 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=2570
+  [ 451/743] Medieval 320x240                         FAIL
+  [DL FAIL] Soft Blue: 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=2569
+  [ 452/743] BrushedMetal_Alt                         FAIL
+  [ 453/743] Soft Blue                                FAIL
+  [DL FAIL] HiPodNextV6: 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=2567
+  [ 455/743] HiPodNextV6                              FAIL
+  [DL FAIL] Flames320: 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=2564
+  [ 456/743] Flames320                                FAIL
+  [DL FAIL] Boselhack_v320: 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=2563
+  [ 457/743] Boselhack_v320                           FAIL
+  [DL FAIL] Grunge320: 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=2558
+  [DL FAIL] Amarok_Plus4: 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=2560
+  [DL FAIL] DGT Red Leaf: 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=2557
+  [ 459/743] Grunge320                                FAIL
+  [ 458/743] Amarok_Plus4                             FAIL
+  [ 460/743] DGT Red Leaf                             FAIL
+  [DL FAIL] Shades Of Black 320: 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=2556
+  [ 461/743] Shades Of Black 320                      FAIL
+  [DL FAIL] DGT Deep: 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=2555
+  [ 462/743] DGT Deep                                 FAIL
+  [DL FAIL] DGT Red Anemone: 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=2551
+  [ 464/743] DGT Red Anemone                          FAIL
+  [DL FAIL] HiPodNextNightV6: 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=2554
+  [ 463/743] HiPodNextNightV6                         FAIL
+  [DL FAIL] DGT Desert: 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=2547
+  [ 465/743] DGT Desert                               FAIL
+  [DL FAIL] iPodUbuntu: 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=2546
+  [ 466/743] iPodUbuntu                               FAIL
+  [DL FAIL] DGT Blue Anemone: 400 Client Error: Bad Request for url: https://themes.rockbox.org//themes/320x240/dgt_blueanemone/DGT%20BlueAnemone.zip
+  [ 467/743] DGT Blue Anemone                         FAIL
+  [DL FAIL] DGT_Bridge: 400 Client Error: Bad Request for url: https://themes.rockbox.org//themes/320x240/dgtbridge/DGTBridge.zip
+  [ 468/743] DGT_Bridge                               FAIL
+  [DL FAIL] nclix: 400 Client Error: Bad Request for url: https://themes.rockbox.org//themes/320x240/nclix/nclix.zip
+  [ 469/743] nclix                                    FAIL
+  [DL FAIL] DGT Pebble: 400 Client Error: Bad Request for url: https://themes.rockbox.org//themes/320x240/dgt_pebble/DGT%20Pebble.zip
+  [ 471/743] DGT Pebble                               FAIL
+  [DL FAIL] Grunge - TZ 320 Edition: 400 Client Error: Bad Request for url: https://themes.rockbox.org//themes/320x240/grunge-tz-1/grunge-tz.zip
+  [ 472/743] Grunge - TZ 320 Edition                  FAIL
+  [DL FAIL] Ironcrad: 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=2538
+  [ 473/743] Ironcrad                                 FAIL
+  [DL FAIL] Pulse50_320: 400 Client Error: Bad Request for url: https://themes.rockbox.org//themes/320x240/pulse50_320/Pulse50_320.zip
+  [ 470/743] Pulse50_320                              FAIL
+  [DL FAIL] SilverBlue: 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=2537
+  [ 474/743] SilverBlue                               FAIL
+  [DL FAIL] DGT Oak: 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=2528
+  [DL FAIL] Moribund320: 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=2534
+  [DL FAIL] DGT Soft Coral: 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=2532
+  [ 478/743] DGT Oak                                  FAIL
+  [ 476/743] Moribund320                              FAIL
+  [ 477/743] DGT Soft Coral                           FAIL
+  [DL FAIL] Moribund 2: 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=2535
+  [ 475/743] Moribund 2                               FAIL
+  [DL FAIL] (Not) MySansa: 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=2526
+  [ 479/743] (Not) MySansa                            FAIL
+  [DL FAIL] DGT Forest: 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=2525
+  [ 480/743] DGT Forest                               FAIL
+  [DL FAIL] DGT infinity: 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=2524
+  [ 481/743] DGT infinity                             FAIL
+  [DL FAIL] CabbieV7H: 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=2523
+  [ 482/743] CabbieV7H                                FAIL
+  [DL FAIL] DGT Anemone: 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=2522
+  [DL FAIL] DGT Leaf: 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=2521
+  [ 483/743] DGT Anemone                              FAIL
+  [ 484/743] DGT Leaf                                 FAIL
+  [DL FAIL] amabee320: 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=2519
+  [ 486/743] amabee320                                FAIL
+  [DL FAIL] Cabbiev2.1mod2_2: 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=2520
+  [ 485/743] Cabbiev2.1mod2_2                         FAIL
+  [DL FAIL] DGTOrange: 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=2518
+  [ 487/743] DGTOrange                                FAIL
+  [DL FAIL] DGT Curled Leaf: 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=2517
+  [ 488/743] DGT Curled Leaf                          FAIL
+  [DL FAIL] StoneY: 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=2515
+  [DL FAIL] StoneX: 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=2516
+  [ 490/743] StoneY                                   FAIL
+  [ 489/743] StoneX                                   FAIL
+  [DL FAIL] DGT River: 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=2514
+  [ 491/743] DGT River                                FAIL
+  [DL FAIL] Green: 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=2513
+  [ 492/743] Green                                    FAIL
+  [DL FAIL] DGT Blue Leaf: 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=2510
+  [ 494/743] DGT Blue Leaf                            FAIL
+  [DL FAIL] DGT Bamboo: 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=2511
+  [ 493/743] DGT Bamboo                               FAIL
+  [DL FAIL] EscapeBod: 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=2509
+  [ 495/743] EscapeBod                                FAIL
+  [DL FAIL] DGT Vista: 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=2508
+  [ 496/743] DGT Vista                                FAIL
+  [DL FAIL] Rocker_Alt: 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=2506
+  [DL FAIL] CabbieV6G: 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=2505
+  [ 497/743] Rocker_Alt                               FAIL
+  [ 498/743] CabbieV6G                                FAIL
+  [DL FAIL] RedQuilt320: 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=2504
+  [ 499/743] RedQuilt320                              FAIL
+  [DL FAIL] Starfield320: 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=2503
+  [ 500/743] Starfield320                             FAIL
+  [DL FAIL] BlueQuilt320: 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=2498
+  [DL FAIL] Pick Up That Can! (320x240): 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=2502
+  [ 502/743] BlueQuilt320                             FAIL
+  [ 501/743] Pick Up That Can! (320x240)              FAIL
+  [DL FAIL] ThemeX: 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=2497
+  [DL FAIL] lebellium Samsung-like 320x240: 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=2494
+  [DL FAIL] Boxagonal: 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=2495
+  [DL FAIL] maclike320: 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=2492
+  [ 503/743] ThemeX                                   FAIL
+  [ 504/743] Boxagonal                                FAIL
+  [ 505/743] lebellium Samsung-like 320x240           FAIL
+  [ 506/743] maclike320                               FAIL
+  [DL FAIL] ArrowsBlue: 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=2487
+  [ 508/743] ArrowsBlue                               FAIL
+  [DL FAIL] CabbieV7A2: 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=2491
+  [ 507/743] CabbieV7A2                               FAIL
+  [DL FAIL] Arrows320: 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=2483
+  [DL FAIL] GreenQuilt: 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=2485
+  [DL FAIL] Seek_n_Destroy_modified_modified: 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=2482
+  [ 510/743] Arrows320                                FAIL
+  [ 509/743] GreenQuilt                               FAIL
+  [ 511/743] Seek_n_Destroy_modified_modified         FAIL
+  [DL FAIL] BrushedRobe320: 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=2478
+  [ 512/743] BrushedRobe320                           FAIL
+  [DL FAIL] Cabbie V6R: 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=2475
+  [ 513/743] Cabbie V6R                               FAIL
+  [DL FAIL] Cabbie V6B: 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=2474
+  [ 514/743] Cabbie V6B                               FAIL
+  [DL FAIL] ReduxReduxOrangeV1.1: 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=2469
+  [DL FAIL] BBL2R: 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=2471
+  [DL FAIL] Redux Redux Orange V2: 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=2468
+  [DL FAIL] Darkness 320: 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=2472
+  [ 517/743] ReduxReduxOrangeV1.1                     FAIL
+  [ 518/743] Redux Redux Orange V2                    FAIL
+  [ 515/743] Darkness 320                             FAIL
+  [ 516/743] BBL2R                                    FAIL
+  [DL FAIL] iPodMod: 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=2464
+  [ 520/743] iPodMod                                  FAIL
+  [DL FAIL] TwoForty: 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=2465
+  [ 519/743] TwoForty                                 FAIL
+  [DL FAIL] xhibition: 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=2454
+  [ 521/743] xhibition                                FAIL
+  [DL FAIL] XPloRR: 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=2448
+  [ 522/743] XPloRR                                   FAIL
+  [DL FAIL] Glass N Shadows Green: 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=2442
+  [ 524/743] Glass N Shadows Green                    FAIL
+  [DL FAIL] Glass N Shadows Orange: 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=2440
+  [ 526/743] Glass N Shadows Orange                   FAIL
+  [DL FAIL] Glass N Shadows Red: 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=2441
+  [ 525/743] Glass N Shadows Red                      FAIL
+  [DL FAIL] Glass N Shadows Blue: 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=2443
+  [ 523/743] Glass N Shadows Blue                     FAIL
+  [DL FAIL] Hills 4.0: 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=2437
+  [DL FAIL] XL Green: 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=2435
+  [DL FAIL] TheDevice: 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=2434
+  [ 527/743] Hills 4.0                                FAIL
+  [ 529/743] TheDevice                                FAIL
+  [ 528/743] XL Green                                 FAIL
+  [DL FAIL] XL 320 Red: 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=2431
+  [ 530/743] XL 320 Red                               FAIL
+  [DL FAIL] Black Road (rewritten): 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=2424
+  [ 532/743] Black Road (rewritten)                   FAIL
+  [DL FAIL] Blue Glow: 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=2430
+  [ 531/743] Blue Glow                                FAIL
+  [DL FAIL] Romanetto Red: 400 Client Error: Bad Request for url: https://themes.rockbox.org//themes/320x240/.rockbox-3/.rockbox.zip
+  [DL FAIL] Corruption: 400 Client Error: Bad Request for url: https://themes.rockbox.org//themes/320x240/corruption/Corruption.zip
+  [ 535/743] Romanetto Red                            FAIL
+  [ 533/743] Corruption                               FAIL
+  [DL FAIL] Abstraction: 400 Client Error: Bad Request for url: https://themes.rockbox.org//themes/320x240/abstraction-1/Abstraction.zip
+  [ 538/743] Abstraction                              FAIL
+  [DL FAIL] ReduxReduxGreen: 400 Client Error: Bad Request for url: https://themes.rockbox.org//themes/320x240/rrg-1/RRg.zip
+  [ 537/743] ReduxReduxGreen                          FAIL
+  [DL FAIL] Citrate 320x240: 400 Client Error: Bad Request for url: https://themes.rockbox.org//themes/320x240/citrate320240-1/Citrate320240.zip
+  [ 536/743] Citrate 320x240                          FAIL
+  [DL FAIL] Hurricane: 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=2413
+  [ 539/743] Hurricane                                FAIL
+  [DL FAIL] CabbieV7G: 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=2412
+  [ 540/743] CabbieV7G                                FAIL
+  [DL FAIL] CabbieV7PB: 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=2408
+  [ 542/743] CabbieV7PB                               FAIL
+  [DL FAIL] Slick Bushfire: 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=2410
+  [ 541/743] Slick Bushfire                           FAIL
+  [DL FAIL] ReduxReduxGreen2: 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=2407
+  [ 543/743] ReduxReduxGreen2                         FAIL
+  [DL FAIL] Tokyo Subway: 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=2399
+  [DL FAIL] Spectrum320: 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=2405
+  [ 545/743] Tokyo Subway                             FAIL
+  [ 544/743] Spectrum320                              FAIL
+  [DL FAIL] Analog320: 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=2390
+  [ 548/743] Analog320                                FAIL
+  [ 534/743] Corrosion                                578KB
+  [DL FAIL] Rockster320Green: 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=2391
+  [ 547/743] Rockster320Green                         FAIL
+  [DL FAIL] ReduxReduxBlue: 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=2396
+  [ 546/743] ReduxReduxBlue                           FAIL
+  [DL FAIL] Romanetto320: 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=2383
+  [ 552/743] Romanetto320                             FAIL
+  [DL FAIL] romanetto 320 green: 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=2388
+  [ 549/743] romanetto 320 green                      FAIL
+  [DL FAIL] White Ice 320: 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=2386
+  [ 550/743] White Ice 320                            FAIL
+  [DL FAIL] Light&Simple320: 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=2381
+  [ 554/743] Light&Simple320                          FAIL
+  [DL FAIL] Ambigen320: 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=2384
+  [ 551/743] Ambigen320                               FAIL
+  [DL FAIL] Crillum: 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=2382
+  [ 553/743] Crillum                                  FAIL
+  [DL FAIL] Beaumont320: 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=2379
+  [ 555/743] Beaumont320                              FAIL
+  [DL FAIL] AAAudio320: 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=2378
+  [DL FAIL] Symmetry: 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=2377
+  [ 557/743] Symmetry                                 FAIL
+  [ 556/743] AAAudio320                               FAIL
+  [DL FAIL] MoltenCobalt(revived): 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=2371
+  [ 560/743] MoltenCobalt(revived)                    FAIL
+  [DL FAIL] aapod: 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=2373
+  [DL FAIL] Strict_Fuze 320: 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=2372
+  [ 558/743] aapod                                    FAIL
+  [ 559/743] Strict_Fuze 320                          FAIL
+  [DL FAIL] BlueMoods320: 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=2370
+  [ 561/743] BlueMoods320                             FAIL
+  [DL FAIL] cread320: 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=2367
+  [ 563/743] cread320                                 FAIL
+  [DL FAIL] D320: 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=2369
+  [ 562/743] D320                                     FAIL
+  [DL FAIL] newClix17GreenRings: 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=2361
+  [ 566/743] newClix17GreenRings                      FAIL
+  [DL FAIL] newClix19blueGlass: 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=2363
+  [ 564/743] newClix19blueGlass                       FAIL
+  [DL FAIL] newClix18frozenGrey: 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=2362
+  [ 565/743] newClix18frozenGrey                      FAIL
+  [DL FAIL] newClix16RedSomething: 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=2360
+  [ 567/743] newClix16RedSomething                    FAIL
+  [DL FAIL] newClix13Fireshine: 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=2358
+  [ 569/743] newClix13Fireshine                       FAIL
+  [DL FAIL] newClix15yellowmesh: 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=2359
+  [ 568/743] newClix15yellowmesh                      FAIL
+  [DL FAIL] newClix12CrushedMetal: 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=2355
+  [ 571/743] newClix12CrushedMetal                    FAIL
+  [DL FAIL] newClix14TexturedSteel: 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=2357
+  [ 570/743] newClix14TexturedSteel                   FAIL
+  [DL FAIL] MetalBoxAmp: 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=2352
+  [ 572/743] MetalBoxAmp                              FAIL
+  [DL FAIL] Blue_Blackness_320: 400 Client Error: Bad Request for url: https://themes.rockbox.org//themes/320x240/blueblackness320/BlueBlackness320.zip
+  [ 573/743] Blue_Blackness_320                       FAIL
+  [DL FAIL] CabbieV8G: 400 Client Error: Bad Request for url: https://themes.rockbox.org//themes/320x240/cabbiev8g/CabbieV8G.zip
+  [ 574/743] CabbieV8G                                FAIL
+  [DL FAIL] Elem320V1.3: 400 Client Error: Bad Request for url: https://themes.rockbox.org//themes/320x240/elem320v1.3-1/Elem320V1.3.zip
+  [ 575/743] Elem320V1.3                              FAIL
+  [DL FAIL] CabbieV8R: 400 Client Error: Bad Request for url: https://themes.rockbox.org//themes/320x240/cabbiev8r-1/CabbieV8R.zip
+  [ 577/743] CabbieV8R                                FAIL
+  [DL FAIL] Keep it Simple, Stupid! V1.1: 400 Client Error: Bad Request for url: https://themes.rockbox.org//themes/320x240/keep_it_simple_stupid!_v1.1/Keep%20It%20Simple%20Stupid!%20V1.1.zip
+  [ 578/743] Keep it Simple, Stupid! V1.1             FAIL
+  [DL FAIL] D3G: 400 Client Error: Bad Request for url: https://themes.rockbox.org//themes/320x240/d3g-1/D3G.zip
+  [ 576/743] D3G                                      FAIL
+  [DL FAIL] Minmal Retro 320: 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=2341
+  [ 579/743] Minmal Retro 320                         FAIL
+  [DL FAIL] Keep It Stupid, Simple! V2.6: 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=2337
+  [ 581/743] Keep It Stupid, Simple! V2.6             FAIL
+  [DL FAIL] BP2: 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=2340
+  [ 580/743] BP2                                      FAIL
+  [DL FAIL] Digicurve 320: 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=2333
+  [ 584/743] Digicurve 320                            FAIL
+  [DL FAIL] MountainFogV1.2-320x240: 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=2336
+  [ 582/743] MountainFogV1.2-320x240                  FAIL
+  [DL FAIL] GlassyBlue 320: 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=2334
+  [ 583/743] GlassyBlue 320                           FAIL
+  [DL FAIL] AR-150-320: 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=2330
+  [ 585/743] AR-150-320                               FAIL
+  [DL FAIL] Dark Lines 320: 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=2328
+  [ 586/743] Dark Lines 320                           FAIL
+  [DL FAIL] Mountain: 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=2327
+  [ 587/743] Mountain                                 FAIL
+  [DL FAIL] Hills 3.1: 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=2325
+  [ 588/743] Hills 3.1                                FAIL
+  [DL FAIL] cBrownPlastic V2: 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=2324
+  [ 589/743] cBrownPlastic V2                         FAIL
+  [DL FAIL] Shadownova320: 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=2323
+  [ 590/743] Shadownova320                            FAIL
+  [DL FAIL] Flow320: 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=2320
+  [ 591/743] Flow320                                  FAIL
+  [DL FAIL] IPhosha V1.1 320: 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=2316
+  [ 593/743] IPhosha V1.1 320                         FAIL
+  [DL FAIL] FuzeRock++: 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=2319
+  [ 592/743] FuzeRock++                               FAIL
+  [DL FAIL] Ambiance320: 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=2313
+  [ 595/743] Ambiance320                              FAIL
+  [DL FAIL] MetalGear320: 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=2315
+  [DL FAIL] BrushedMetal V1.2: 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=2311
+  [ 594/743] MetalGear320                             FAIL
+  [ 596/743] BrushedMetal V1.2                        FAIL
+  [DL FAIL] SMART 320x240: 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=2309
+  [ 597/743] SMART 320x240                            FAIL
+  [DL FAIL] Frost Box V2: 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=2307
+  [ 598/743] Frost Box V2                             FAIL
+  [DL FAIL] Boombox 1.2 320x240: 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=2305
+  [ 599/743] Boombox 1.2 320x240                      FAIL
+  [DL FAIL] Fuze Classic Mod 320: 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=2303
+  [ 601/743] Fuze Classic Mod 320                     FAIL
+  [DL FAIL] FuzeRock320: 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=2301
+  [DL FAIL] Bloodbox Fixed: 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=2304
+  [ 602/743] FuzeRock320                              FAIL
+  [ 600/743] Bloodbox Fixed                           FAIL
+  [DL FAIL] Smartie2: 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=2300
+  [ 603/743] Smartie2                                 FAIL
+  [DL FAIL] LCARS 320: 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=2298
+  [DL FAIL] XL blue 320x240 version: 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=2297
+  [ 604/743] LCARS 320                                FAIL
+  [ 605/743] XL blue 320x240 version                  FAIL
+  [DL FAIL] OrangeGlowV2: 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=2292
+  [ 608/743] OrangeGlowV2                             FAIL
+  [DL FAIL] Azure1.1: 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=2295
+  [DL FAIL] Eight320x240V1.1: 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=2291
+  [ 606/743] Azure1.1                                 FAIL
+  [ 609/743] Eight320x240V1.1                         FAIL
+  [DL FAIL] ReduxReduxOrange: 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=2293
+  [ 607/743] ReduxReduxOrange                         FAIL
+  [DL FAIL] arc-en-ciel: 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=2288
+  [ 610/743] arc-en-ciel                              FAIL
+  [DL FAIL] Eight(320x240): 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=2284
+  [ 611/743] Eight(320x240)                           FAIL
+  [DL FAIL] BrushedMetal v1.1: 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=2281
+  [ 612/743] BrushedMetal v1.1                        FAIL
+  [DL FAIL] RedBox 2.0 - Ultimate Player: 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=2275
+  [DL FAIL] RedBox - Ultimate Player: 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=2229
+  [DL FAIL] Amarok_Lite: 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=2256
+  [ 615/743] RedBox - Ultimate Player                 FAIL
+  [ 613/743] RedBox 2.0 - Ultimate Player             FAIL
+  [ 614/743] Amarok_Lite                              FAIL
+  [DL FAIL] Less: 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=2204
+  [DL FAIL] Insomnia v2: 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=2225
+  [ 617/743] Less                                     FAIL
+  [ 616/743] Insomnia v2                              FAIL
+  [DL FAIL] PodTwo: 400 Client Error: Bad Request for url: https://themes.rockbox.org//themes/320x240/podtwo-r91-themesite/PodTwo-r91-themesite.zip
+  [DL FAIL] naranjada: 400 Client Error: Bad Request for url: https://themes.rockbox.org//themes/320x240/naranjada_3.1/naranjada_3.1.zip
+  [ 619/743] PodTwo                                   FAIL
+  [DL FAIL] redux: 400 Client Error: Bad Request for url: https://themes.rockbox.org//themes/320x240/redux/redux.zip
+  [ 620/743] naranjada                                FAIL
+  [DL FAIL] Ash: 400 Client Error: Bad Request for url: https://themes.rockbox.org//themes/320x240/ash-r94-themesite/Ash-r94-themesite.zip
+  [ 621/743] redux                                    FAIL
+  [ 618/743] Ash                                      FAIL
+  [DL FAIL] PodOne: 400 Client Error: Bad Request for url: https://themes.rockbox.org//themes/320x240/podone-r75-themesite/PodOne-r75-themesite.zip
+  [DL FAIL] Basta: 400 Client Error: Bad Request for url: https://themes.rockbox.org//themes/320x240/basta-r80-themesite/Basta-r80-themesite.zip
+  [ 623/743] PodOne                                   FAIL
+  [ 622/743] Basta                                    FAIL
+  [DL FAIL] Digital: 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=2103
+  [DL FAIL] Googley-Classic-Clippy: 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=2027
+  [DL FAIL] iBox: 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=2042
+  [ 624/743] Digital                                  FAIL
+  [DL FAIL] Googley-Classic-Scarlet: 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=2026
+  [ 625/743] iBox                                     FAIL
+  [ 627/743] Googley-Classic-Scarlet                  FAIL
+  [ 626/743] Googley-Classic-Clippy                   FAIL
+  [DL FAIL] Googley-Classic-Storm: 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=2025
+  [DL FAIL] Googley-Classic-Green: 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=2024
+  [ 628/743] Googley-Classic-Storm                    FAIL
+  [ 629/743] Googley-Classic-Green                    FAIL
+  [DL FAIL] Googley-Classic-Orange: 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=2023
+  [ 630/743] Googley-Classic-Orange                   FAIL
+  [DL FAIL] Googley-Classic-Lime: 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=2020
+  [DL FAIL] Googley-Classic-Blue: 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=2022
+  [ 632/743] Googley-Classic-Lime                     FAIL
+  [ 631/743] Googley-Classic-Blue                     FAIL
+  [DL FAIL] MinimalX: 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=1962
+  [ 633/743] MinimalX                                 FAIL
+  [DL FAIL] pixelsky: 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=1882
+  [ 635/743] pixelsky                                 FAIL
+  [DL FAIL] goldSpark: 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=1940
+  [ 634/743] goldSpark                                FAIL
+  [DL FAIL] Origami: 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=1825
+  [ 636/743] Origami                                  FAIL
+  [DL FAIL] Alternative: 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=1742
+  [ 639/743] Alternative                              FAIL
+  [DL FAIL] Terminal: 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=1739
+  [ 640/743] Terminal                                 FAIL
+  [DL FAIL] Epilogue Remix: 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=1717
+  [ 641/743] Epilogue Remix                           FAIL
+  [DL FAIL] Hazard Dark: 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=1699
+  [ 643/743] Hazard Dark                              FAIL
+  [DL FAIL] Dark Hack: 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=1700
+  [ 642/743] Dark Hack                                FAIL
+  [DL FAIL] Simply Green: 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=1789
+  [ 638/743] Simply Green                             FAIL
+  [DL FAIL] Epilogue: 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=1691
+  [DL FAIL] miXtheme: 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=1819
+  [DL FAIL] Hazard Light: 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=1698
+  [ 645/743] Epilogue                                 FAIL
+  [ 637/743] miXtheme                                 FAIL
+  [ 644/743] Hazard Light                             FAIL
+  [ 646/743] Rock Beats                               24KB
+  [ 648/743] RockboxPlay                              56KB
+  [ 647/743] Cabbie Classic                           45KB
+  [ 649/743] OptimalInfo                              47KB
+  [ 651/743] AF_Black                                 67KB
+  [ 650/743] AF_Remote                                82KB
+  [DL FAIL] iClean: 400 Client Error: Bad Request for url: https://themes.rockbox.org//themes/320x240/iclean/iClean.zip
+  [ 655/743] iClean                                   FAIL
+  [DL FAIL] MStyle: 400 Client Error: Bad Request for url: https://themes.rockbox.org//themes/320x240/mstyle/MStyle.zip
+  [ 656/743] MStyle                                   FAIL
+  [ 653/743] AF_Flow                                  118KB
+  [ 654/743] iDark                                    106KB
+  [DL FAIL] Cabbie v2++: 400 Client Error: Bad Request for url: https://themes.rockbox.org//themes/320x240/cabbiev2++/cabbiev2++.zip
+  [ 657/743] Cabbie v2++                              FAIL
+  [DL FAIL] rayboradio_OB: 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=1464
+  [ 658/743] rayboradio_OB                            FAIL
+  [DL FAIL] AW200glass: 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=1391
+  [ 661/743] AW200glass                               FAIL
+  [ 652/743] AF_Squeeze                               201KB
+  [DL FAIL] Ultima: 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=1457
+  [ 659/743] Ultima                                   FAIL
+  [DL FAIL] Exit: 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=1412
+  [ 660/743] Exit                                     FAIL
+  [DL FAIL] LightRays: 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=1320
+  [ 665/743] LightRays                                FAIL
+  [DL FAIL] StarWars: 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=1366
+  [ 662/743] StarWars                                 FAIL
+  [DL FAIL] Amarok_plus3: 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=1365
+  [ 663/743] Amarok_plus3                             FAIL
+  [DL FAIL] cabbiev 4: 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=1336
+  [ 664/743] cabbiev 4                                FAIL
+  [DL FAIL] Clasical_Dark: 400 Client Error: Bad Request for url: https://themes.rockbox.org//themes/320x240/classical_dark/Classical_Dark.zip
+  [ 667/743] Clasical_Dark                            FAIL
+  [DL FAIL] Rockflow: 400 Client Error: Bad Request for url: https://themes.rockbox.org//themes/320x240/rockflow-2011/rockflow-2011.zip
+  [ 668/743] Rockflow                                 FAIL
+  [DL FAIL] iClassic Square: 400 Client Error: Bad Request for url: https://themes.rockbox.org//themes/320x240/iclassic-square_v1,0/iClassic-Square_v1,0.zip
+  [ 669/743] iClassic Square                          FAIL
+  [DL FAIL] iClassic: 400 Client Error: Bad Request for url: https://themes.rockbox.org//themes/320x240/iclassic_v1.1/iClassic_v1.1.zip
+  [ 670/743] iClassic                                 FAIL
+  [DL FAIL] iVideo: 400 Client Error: Bad Request for url: https://themes.rockbox.org//themes/320x240/ivideo_v1.2/iVideo_v1.2.zip
+  [ 671/743] iVideo                                   FAIL
+  [DL FAIL] retroTape: 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=1286
+  [ 673/743] retroTape                                FAIL
+  [DL FAIL] CenterArt: 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=1307
+  [ 672/743] CenterArt                                FAIL
+  [DL FAIL] Thin Basic - iPod Video: 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=1265
+  [DL FAIL] Rockbox Modern: 400 Client Error: Bad Request for url: https://themes.rockbox.org//themes/320x240/rockbox-modern-ipod-video/Rockbox-modern-ipod-video.zip
+  [DL FAIL] 240: 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=1280
+  [ 675/743] Thin Basic - iPod Video                  FAIL
+  [ 674/743] 240                                      FAIL
+  [ 666/743] Rockbox Modern                           FAIL
+  [DL FAIL] iLike: 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=1260
+  [ 676/743] iLike                                    FAIL
+  [DL FAIL] Inspiration 2K11: 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=1228
+  [ 677/743] Inspiration 2K11                         FAIL
+  [DL FAIL] photoSkins-bass: 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=1202
+  [ 678/743] photoSkins-bass                          FAIL
+  [DL FAIL] arboxWidgets: 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=1201
+  [ 679/743] arboxWidgets                             FAIL
+  [DL FAIL] DriveBox: 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=1191
+  [ 680/743] DriveBox                                 FAIL
+  [DL FAIL] Slick - Let It Blue: 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=1188
+  [ 681/743] Slick - Let It Blue                      FAIL
+  [DL FAIL] Cabbie 3.0: 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=1187
+  [ 682/743] Cabbie 3.0                               FAIL
+  [DL FAIL] FSM(Flying Spaghetti Monster): 400 Client Error: Bad Request for url: https://themes.rockbox.org//themes/320x240/fsm/FSM.zip
+  [ 687/743] FSM(Flying Spaghetti Monster)            FAIL
+  [DL FAIL] nerdSketch: 400 Client Error: Bad Request for url: https://themes.rockbox.org//themes/320x240/nerdsketch_v4.0/nerdSketch_v4.0.zip
+  [ 685/743] nerdSketch                               FAIL
+  [DL FAIL] AW200: 400 Client Error: Bad Request for url: https://themes.rockbox.org//themes/320x240/aw200_v4.0-1/AW200_v4.0.zip
+  [ 686/743] AW200                                    FAIL
+  [DL FAIL] Whiteyv2: 400 Client Error: Bad Request for url: https://themes.rockbox.org//themes/320x240/whiteyv2/Whiteyv2.zip
+  [ 688/743] Whiteyv2                                 FAIL
+  [ 683/743] Cabbie 3.0 Mod                           50KB
+  [DL FAIL] FullTouchD2: 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=979
+  [ 684/743] Housepets! Comic Fan-theme               99KB
+  [ 692/743] FullTouchD2                              FAIL
+  [DL FAIL] Pen&Paper_Plus: 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=997
+  [DL FAIL] AluminArt: 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=999
+  [ 690/743] Pen&Paper_Plus                           FAIL
+  [ 689/743] AluminArt                                FAIL
+  [DL FAIL] AF_Metal: 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=995
+  [ 691/743] AF_Metal                                 FAIL
+  [DL FAIL] DetailText: 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=946
+  [ 693/743] DetailText                               FAIL
+  [ 694/743] jBox                                     48KB
+  [ 700/743] AF_iAudio7                               139KB
+  [DL FAIL] BeoBox: 400 Client Error: Bad Request for url: https://themes.rockbox.org//themes/320x240/beobox-2/BeoBox.zip
+  [ 697/743] BeoBox                                   FAIL
+  [DL FAIL] Dusk: 400 Client Error: Bad Request for url: https://themes.rockbox.org//themes/320x240/dusk/Dusk.zip
+  [ 698/743] Dusk                                     FAIL
+  [DL FAIL] Rockboxed: 400 Client Error: Bad Request for url: https://themes.rockbox.org//themes/320x240/rockboxed-ipodvideo/Rockboxed-ipodvideo.zip
+  [ 696/743] Rockboxed                                FAIL
+  [DL FAIL] SIMPLE for D2+: 400 Client Error: Bad Request for url: https://themes.rockbox.org//themes/320x240/simple-d2p/SIMPLE-D2P.zip
+  [ 699/743] SIMPLE for D2+                           FAIL
+  [ 695/743] jBox White                               48KB
+  [DL FAIL] AF_Satin: 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=749
+  [ 701/743] AF_Satin                                 FAIL
+  [DL FAIL] photoSkins-red: 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=744
+  [ 706/743] photoSkins-red                           FAIL
+  [DL FAIL] photoSkins-vinyl: 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=746
+  [DL FAIL] photoSkins-blue: 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=747
+  [ 704/743] photoSkins-vinyl                         FAIL
+  [DL FAIL] photoSkins-tiger: 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=748
+  [ 703/743] photoSkins-blue                          FAIL
+  [ 702/743] photoSkins-tiger                         FAIL
+  [DL FAIL] photoSkins-grey: 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=745
+  [ 705/743] photoSkins-grey                          FAIL
+  [DL FAIL] photoSkins-yellow: 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=743
+  [ 707/743] photoSkins-yellow                        FAIL
+  [DL FAIL] photoSkins-circuit: 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=742
+  [ 708/743] photoSkins-circuit                       FAIL
+  [DL FAIL] photoSkins-blue3: 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=741
+  [DL FAIL] photoSkins-redVinyl: 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=739
+  [ 709/743] photoSkins-blue3                         FAIL
+  [DL FAIL] photoSkins-green: 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=738
+  [ 711/743] photoSkins-redVinyl                      FAIL
+  [ 712/743] photoSkins-green                         FAIL
+  [DL FAIL] photoSkins-road: 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=740
+  [ 710/743] photoSkins-road                          FAIL
+  [DL FAIL] photoSkins-orange: 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=737
+  [ 713/743] photoSkins-orange                        FAIL
+  [DL FAIL] photoSkins-blue2: 400 Client Error: Bad Request for url: https://themes.rockbox.org//themes/320x240/photoskins-blue2_v1.1/photoSkins-blue2_v1.1.zip
+  [ 714/743] photoSkins-blue2                         FAIL
+  [DL FAIL] CNI - Blue Sheen: 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=681
+  [ 720/743] CNI - Blue Sheen                         FAIL
+  [DL FAIL] CNI - Copper: 400 Client Error: Bad Request for url: https://themes.rockbox.org//themes/320x240/cni_copper/cni_copper.zip
+  [ 719/743] CNI - Copper                             FAIL
+  [DL FAIL] CNI - Golden Brown: 400 Client Error: Bad Request for url: https://themes.rockbox.org//themes/320x240/cni_goldenbrown/cni_goldenbrown.zip
+  [ 718/743] CNI - Golden Brown                       FAIL
+  [DL FAIL] CNI - Greenzo: 400 Client Error: Bad Request for url: https://themes.rockbox.org//themes/320x240/cni_greenzo/cni_greenzo.zip
+  [ 717/743] CNI - Greenzo                            FAIL
+  [DL FAIL] CNI - Peaches: 400 Client Error: Bad Request for url: https://themes.rockbox.org//themes/320x240/cni_peaches/cni_peaches.zip
+  [ 716/743] CNI - Peaches                            FAIL
+  [DL FAIL] CNI - Strawberries & Cream: 400 Client Error: Bad Request for url: https://themes.rockbox.org//themes/320x240/cni_strawberriesandcream/cni_strawberriesandcream.zip
+  [ 715/743] CNI - Strawberries & Cream               FAIL
+  [DL FAIL] Knightbox D3 iPod: 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=635
+  [ 723/743] Knightbox D3 iPod                        FAIL
+  [DL FAIL] AF_Sand: 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=659
+  [ 722/743] AF_Sand                                  FAIL
+  [DL FAIL] CNI Aquamarine: 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=680
+  [DL FAIL] AF_Wood: 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=602
+  [ 721/743] CNI Aquamarine                           FAIL
+  [DL FAIL] iCatcher: 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=580
+  [ 724/743] AF_Wood                                  FAIL
+  [ 725/743] iCatcher                                 FAIL
+  [DL FAIL] UniCatcher: 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=577
+  [ 726/743] UniCatcher                               FAIL
+  [DL FAIL] boxes: 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=574
+  [ 727/743] boxes                                    FAIL
+  [DL FAIL] Free-State-SBS: 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=424
+  [DL FAIL] Widescreen: 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=523
+  [ 731/743] Free-State-SBS                           FAIL
+  [DL FAIL] SpartanBlack: 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=524
+  [ 729/743] Widescreen                               FAIL
+  [ 728/743] SpartanBlack                             FAIL
+  [DL FAIL] BlueRays: 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=483
+  [ 730/743] BlueRays                                 FAIL
+  [DL FAIL] Amarok_Plus: 400 Client Error: Bad Request for url: https://themes.rockbox.org//themes/320x240/amarok_plus/amarok_plus.zip
+  [ 733/743] Amarok_Plus                              FAIL
+  [DL FAIL] Kullah-Fool: 400 Client Error: Bad Request for url: https://themes.rockbox.org//themes/320x240/kullah-fool/kullah-fool.zip
+  [ 737/743] Kullah-Fool                              FAIL
+  [DL FAIL] Christmas: 400 Client Error: Bad Request for url: https://themes.rockbox.org//themes/320x240/christmas/Christmas.zip
+  [ 736/743] Christmas                                FAIL
+  [ 735/743] Deep sea                                 95KB
+  [ 732/743] Amarok_Plus2                             156KB
+  [ 734/743] Amarok                                   154KB
+  [DL FAIL] AAFreak: 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=152
+  [ 739/743] AAFreak                                  FAIL
+  [DL FAIL] Big Info: 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=52
+  [ 740/743] Big Info                                 FAIL
+  [DL FAIL] FullScreen: 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=153
+  [ 738/743] FullScreen                               FAIL
+  [DL FAIL] plans: 400 Client Error: Bad Request for url: https://themes.rockbox.org//themes/320x240/plans/plans.zip
+  [ 741/743] plans                                    FAIL
+  [DL FAIL] Boofers: 400 Client Error: Bad Request for url: https://themes.rockbox.org//themes/320x240/boofers/Boofers.zip
+  [ 742/743] Boofers                                  FAIL
+  [DL FAIL] ipodWidgets: 400 Client Error: Bad Request for url: https://themes.rockbox.org/download.php?themeid=10
+  [ 743/743] ipodWidgets                              FAIL
+
+Converting …
+  [   1/743] ⚠  MiPod-nfo                                      0.05s  1err
+  [   2/743] ⚠  MiPod-art1st90                                 0.01s  3err
+  [   3/743] ✅ Iris Morning                                   0.02s
+  [   4/743] ✅ Iris Night                                     0.02s
+  [   5/743] ✅ Iris Dawn                                      0.01s
+  [   6/743] ✅ Iris                                           0.02s
+  [   7/743] ⚠  carbon_plus_BigAA_unicode_bright               0.56s  5err
+  [   8/743] ⚠  carbon_plus_BigAA_unicode_Dark                 0.52s  5err
+  [   9/743] ⚠  Themify                                        0.18s  2err
+  [  10/743] ✅ sakuraa                                        0.01s
+  [  11/743] ✅ sakuraaa                                       0.01s
+  [  12/743] ⚠  DAP-393                                        0.12s  2err
+  [  13/743] ⚠  Bookshelf                                      0.02s  7err
+  [  14/743] ✅ iFLX 1.1                                       0.04s  1warn
+  [  15/743] ✅ iFLX                                           0.03s  1warn
+  [  16/743] ✅ RockDSi                                        0.09s
+  [  17/743] ⚠  LookAtMe                                       0.28s  1err
+  [  18/743] ⚠  Widepod 2                                      0.04s  3err
+  [  19/743] ✅ crowPod                                        0.11s
+  [  20/743] ✅ Jive_mono (v2) mod                             0.08s
+  [  21/743] ✅ SNESPOD                                        0.02s
+  [  22/743] ✅ Minecraft (Nether Biome Edition)               0.04s
+  [  23/743] ✅ Minecraft (Plains Biome Edition)               0.04s
+  [  25/743] ✅ RatPod                                         0.11s  2warn
+  [  26/743] ✅ rockboxCJK                                     0.11s
+  [  27/743] ✅ Nuevo.Terminal                                 0.01s
+  [  28/743] ✅ Obsede' 2                                      0.22s
+  [  29/743] ✅ entune_audio_ext_font                          0.1s
+  [  30/743] ✅ entune_audio                                   0.03s
+  [  31/743] ✅ Jive_blue                                      0.09s
+  [  32/743] ✅ Jive_mono                                      0.09s
+  [  33/743] ⚠  minimal_RTCsync                                0.04s  1err
+  [  34/743] ✅ SNAZZPKT                                       0.04s  1warn
+  [  35/743] ✅ Rainbow Icons                                  0.05s
+  [  36/743] ✅ Breezepod Dark                                 0.03s
+  [  37/743] ✅ Breezepod Light                                0.05s
+  [  38/743] ⚠  FleshAndBones                                  0.03s  2err
+  [  39/743] ✅ Obsede' minimal                                0.36s
+  [  40/743] ❌ Cover240                                       error
+  [  41/743] ⚠  GreyT5                                         0.03s  1err
+  [  42/743] ✅ NeonGrey2                                      0.02s
+  [  43/743] ❌ SnartyInter                                    error
+  [  44/743] ✅ SlateyPod5                                     0.03s
+  [  45/743] ✅ iPone                                          0.03s  1warn
+  [  46/743] ❌ SnaryGrey                                      error
+  [  47/743] ⚠  digitalRedux                                   0.07s  3err
+  [  48/743] ⚠  dst                                            0.08s  1err
+  [  49/743] ⚠  dst_dark                                       0.07s  1err
+  [  50/743] ⚠  iMMX Inverted                                  0.01s  3err
+  [checkpoint saved]
+  [  51/743] ❌ SNARTYNEON                                     error
+  [  52/743] ✅ bunnyPod                                       0.04s
+  [  53/743] ✅ MOTHERBOARD                                    0.03s  2warn
+  [  54/743] ❌ SNARTYMONO                                     error
+  [  55/743] ✅ draingang iClassic                             0.03s
+  [  56/743] ❌ YourChoice                                     error
+  [  57/743] ✅ Neon3                                          0.03s
+  [  58/743] ✅ 1ST_GEN_REMIX                                  0.02s
+  [  59/743] ❌ CrazyBit Mono                                  error
+  [  60/743] ✅ BACKBONE                                       0.01s
+  [  61/743] ✅ SNAZZA                                         0.02s  1warn
+  [  62/743] ✅ OSSA                                           0.01s
+  [  63/743] ⚠  Radius - Dark                                  0.09s  2err
+  [  64/743] ⚠  Radius - Light                                 0.11s  2err
+  [  65/743] ❌ Snappy                                         error
+  [  66/743] ✅ Wii_menu (Updated!)                            0.06s
+  [  67/743] ✅ Wii_menu                                       0.04s
+  [  68/743] ⚠  Vintage Cassette                               0.23s  1err
+  [  69/743] ✅ Minecraft (Cherry Biome Edition)               0.04s
+  [  70/743] ❌ Nether                                         error
+  [  71/743] ❌ SNARTX                                         error
+  [  72/743] ✅ Pixel Computer                                 0.06s  3warn
+  [  73/743] ✅ The Letter                                     0.02s
+  [  74/743] ✅ Walkman Sports                                 0.16s
+  [  75/743] ✅ Cyan                                           0.06s
+  [  76/743] ✅ Rainbow Icons v1.1                             0.05s
+  [  77/743] ❌ Obsede'                                        error
+  [  78/743] ❌ OneBit_OLED                                    error
+  [  79/743] ⚠  Satellite                                      0.61s  7err
+  [  80/743] ⚠  XP                                             0.09s  2err
+  [  81/743] ⚠  SNAZZx90                                       0.01s  1err
+  [  82/743] ❌ SNARTY                                         error
+  [  83/743] ✅ FreshOS                                        0.03s
+  [  84/743] ❌ OneBit_VFD                                     error
+  [  85/743] ❌ OMNIBIT-X                                      error
+  [  86/743] ❌ OneBit_GEIGER                                  error
+  [  87/743] ❌ OneBit_iRiver                                  error
+  [  88/743] ❌ OneBit_VFD_ALT                                 error
+  [  89/743] ❌ OneBit_Mono                                    error
+  [  90/743] ❌ OneBitMono_2                                   error
+  [  91/743] ❌ One_Bit_VFD                                    error
+  [  92/743] ❌ OneBit_TRYPOD_2                                error
+  [  93/743] ❌ OneBit_TRYPOD_ALT                              error
+  [  94/743] ❌ OneBit_TRYPOD                                  error
+  [  95/743] ❌ OneBit_TO_VFD                                  error
+  [  96/743] ❌ OneBit_RED_VFD                                 error
+  [  97/743] ❌ OneBit_PO_VFD                                  error
+  [  98/743] ❌ OneBit_PG_VFD                                  error
+  [  99/743] ❌ OneBit_OP_VFD                                  error
+  [ 100/743] ❌ OneBit_Hal-9000_VFD                            error
+  [checkpoint saved]
+  [ 101/743] ❌ OneBit_GP_VFD                                  error
+  [ 102/743] ❌ OneBit_DOJ_VFD                                 error
+  [ 103/743] ❌ OneBit_BLEU_VFD                                error
+  [ 104/743] ⚠  poppetaa                                       0.03s  7err
+  [ 105/743] ⚠  poppet                                         0.02s  7err
+  [ 106/743] ⚠  teppopaa                                       0.03s  7err
+  [ 107/743] ⚠  teppop                                         0.02s  7err
+  [ 108/743] ✅ OP_1                                           0.01s  1warn
+  [ 109/743] ⚠  Crunchy                                        0.0s  4err
+  [ 110/743] ⚠  SKIDMARK                                       0.02s  1err
+  [ 111/743] ⚠  Orbit                                          0.06s  7err
+  [ 112/743] ⚠  SNAZZ3                                         0.02s  2err
+  [ 113/743] ⚠  Die Bahn                                       0.01s  2err
+  [ 114/743] ⚠  Portel 2                                       0.03s  10err
+  [ 115/743] ⚠  WMP11                                          0.09s  2err
+  [ 116/743] ❌ OneBit Monochrome                              error
+  [ 117/743] ❌ OneBit VFD                                     error
+  [ 118/743] ❌ SNAZZY                                         error
+  [ 119/743] ✅ SNAZZ2                                         0.02s  1warn
+  [ 120/743] ✅ NeonGreyMOD                                    0.02s
+  [ 121/743] ✅ digitalReduxDetox                              0.11s
+  [ 122/743] ✅ SNAZZ                                          0.02s  1warn
+  [ 123/743] ⚠  SPAZZ                                          0.02s  1err
+  [ 124/743] ✅ BONES                                          0.01s
+  [ 125/743] ⚠  win95_wide_edition                             0.04s  1err
+  [ 126/743] ✅ iPodOS (WPS only)                              0.05s  2warn
+  [ 127/743] ✅ SlateyPod4                                     0.02s
+  [ 128/743] ⚠  Slatey5                                        0.02s  1err
+  [ 129/743] ⚠  win95                                          0.03s  2err
+  [ 130/743] ⚠  win95 (FIXED! works with installer)            0.03s  2err
+  [ 131/743] ⚠  SlateyPod3                                     0.02s  1err
+  [ 132/743] ⚠  Slatey4                                        0.02s  1err
+  [ 133/743] ⚠  ipodmod3blkFixed                               0.12s  1err
+  [ 134/743] ✅ retroTapeFixed                                 0.04s  1warn
+  [ 135/743] ⚠  Interpod 2                                     0.06s  5err
+  [ 136/743] ⚠  Widenight                                      0.05s  9err
+  [ 137/743] ⚠  Widepod                                        0.07s  9err
+  [ 138/743] ⚠  Oni                                            0.02s  3err
+  [ 139/743] ⚠  GreyT4                                         0.02s  1err
+  [ 140/743] ⚠  Dolcemente2                                    0.03s  2err
+  [ 141/743] ✅ NeonGrey                                       0.02s
+  [ 142/743] ⚠  SlateyPod2                                     0.03s  1err
+  [ 143/743] ⚠  SlateyPod                                      0.02s  1err
+  [ 144/743] ⚠  Dolcemente                                     0.03s  1err
+  [ 145/743] ⚠  GreyT3                                         0.03s  1err
+  [ 146/743] ✅ Neon2                                          0.03s
+  [ 147/743] ✅ Slatey3                                        0.02s
+  [ 148/743] ⚠  Slatey                                         0.02s  1err
+  [ 149/743] ⚠  Slatey2                                        0.04s  1err
+  [ 150/743] ⚠  ModernBox                                      0.04s  2err
+  [checkpoint saved]
+  [ 151/743] ⚠  Neon                                           0.04s  5err
+  [ 152/743] ⚠  adwaitapod dark Simplified                     0.59s  9err
+  [ 153/743] ⚠  adwaitapod Simplified                          0.62s  9err
+  [ 154/743] ⚠  adwaitapod dark                                0.54s  4err
+  [ 155/743] ⚠  adwaitapod                                     0.54s  4err
+  [ 156/743] ⚠  Interpod                                       0.06s  1err
+  [ 157/743] ⚠  Nightpod                                       0.05s  1err
+  [ 158/743] ⚠  ASH5                                           0.03s  3err
+  [ 159/743] ⚠  GreyPod3                                       0.04s  3err
+  [ 160/743] ⚠  ASH4                                           0.02s  3err
+  [ 161/743] ⚠  GreyPod2                                       0.03s  3err
+  [ 162/743] ⚠  GreyPod                                        0.02s  1err
+  [ 163/743] ⚠  ASH3                                           0.01s  2err
+  [ 164/743] ⚠  Ash2a                                          0.01s  1err
+  [ 165/743] ⚠  ASH2                                           0.02s  2err
+  [ 166/743] ⚠  iPodMod3Blk                                    0.04s  1err
+  [ 167/743] ⚠  redux m3k                                      0.03s  15err
+  [ 168/743] ⚠  InfoMatrix-v2                                  0.04s  1err
+  [ 169/743] ✅ iPod reFresh Four                              0.05s
+  [ 170/743] ✅ iPod reFresh Three                             0.05s
+  [ 171/743] ✅ iPod reFresh Two                               0.06s
+  [ 172/743] ✅ iPod reFresh One                               0.06s
+  [ 173/743] ⚠  FarbeEin2                                      0.03s  10err
+  [ 174/743] ⚠  ThemeThree                                     0.04s  1err
+  [ 175/743] ✅ icsstyle320                                    0.03s  1warn
+  [ 176/743] ⚠  GrunEin                                        0.02s  10err
+  [ 177/743] ✅ iRB_Video                                      0.03s
+  [ 178/743] ⚠  iRB_Modern                                     0.03s  1err
+  [ 179/743] ⚠  iRB_Classic                                    0.04s  8err
+  [ 180/743] ⚠  Rust                                           0.03s  1err
+  [ 181/743] ⚠  wavy                                           0.03s  2err
+  [ 182/743] ⚠  Bluet2                                         0.04s  2err
+  [ 183/743] ⚠  Redt                                           0.02s  2err
+  [ 184/743] ✅ MacClassicCol                                  0.02s
+  [ 185/743] ⚠  Greent2                                        0.03s  2err
+  [ 186/743] ⚠  revel                                          0.02s  2err
+  [ 187/743] ⚠  BigInfoAA 320x240                              0.05s  4err
+  [ 188/743] ⚠  AMusicPod dark                                 0.04s  1err
+  [ 189/743] ⚠  AMusicPod                                      0.04s  1err
+  [ 190/743] ✅ iRetro                                         0.03s
+  [ 191/743] ✅ PI5                                            0.12s
+  [ 192/743] ⚠  PI3                                            0.05s  2err
+  [ 193/743] ⚠  bluesands                                      0.03s  3err
+  [ 194/743] ⚠  Desert Sands                                   0.02s  1err
+  [ 195/743] ⚠  Alt2p tuned to perfection                      0.01s  1err
+  [ 196/743] ⚠  emandem                                        0.03s  2err
+  [ 197/743] ⚠  ColourWabbie                                   0.09s  2err
+  [ 198/743] ⚠  haZZard2020                                    0.02s  2err
+  [ 199/743] ✅ iVideoDark                                     0.02s
+  [ 200/743] ⚠  Sugaryellow320                                 0.04s  4err
+  [checkpoint saved]
+  [ 201/743] ⚠  Sugarblue320                                   0.05s  4err
+  [ 202/743] ✅ Generic Blue                                   0.03s
+  [ 203/743] ✅ Generic Green                                  0.02s
+  [ 204/743] ⚠  PodcastInfoTheme                               0.02s  2err
+  [ 205/743] ✅ Wisp320                                        0.03s
+  [ 206/743] ✅ MacClassic320                                  0.03s
+  [ 207/743] ✅ Neu320                                         0.02s
+  [ 208/743] ⚠  FP_2020                                        0.05s  5err
+  [ 209/743] ✅ Fsc320                                         0.1s
+  [ 210/743] ✅ Grn320                                         0.08s
+  [ 211/743] ✅ Pro320                                         0.08s
+  [ 212/743] ⚠  mind320                                        0.02s  8err
+  [ 213/743] ⚠  iMMXX                                          0.01s  3err
+  [ 214/743] ⚠  contrast320                                    0.02s  5err
+  [ 215/743] ⚠  zezayer                                        0.01s  4err
+  [ 216/743] ✅ DarkGlass320                                   0.05s
+  [ 217/743] ⚠  Cassette Pod                                   0.04s  5err
+  [ 218/743] ⚠  Debalanced                                     0.03s  1err
+  [ 219/743] ⚠  NewMetal7G                                     0.03s  1err
+  [ 220/743] ⚠  ReBalanced320                                  0.02s  1err
+  [ 221/743] ⚠  IL2P                                           0.02s  5err
+  [ 222/743] ⚠  ART in Silver                                  0.03s  2err
+  [ 223/743] ⚠  Boombox2                                       0.02s  1err
+  [ 224/743] ✅ bill-2020-REV1                                 0.04s
+  [ 225/743] ✅ bill-2020                                      0.05s
+  [ 226/743] ⚠  Circular                                       0.13s  3err
+  [ 227/743] ✅ C2B                                            0.04s
+  [ 228/743] ✅ InfoMatrix-Classic                             0.03s  1warn
+  [ 229/743] ✅ C5                                             0.03s
+  [ 230/743] ⚠  C3                                             0.03s  1err
+  [ 231/743] ✅ C6                                             0.05s
+  [ 232/743] ✅ C8                                             0.04s
+  [ 233/743] ⚠  Cute                                           0.02s  3err
+  [ 234/743] ⚠  IL2                                            0.02s  6err
+  [ 235/743] ✅ poanyc_blue                                    0.0s
+  [ 236/743] ⚠  FP_london2                                     0.04s  5err
+  [ 237/743] ✅ bill-2019                                      0.03s
+  [ 238/743] ⚠  Contours                                       0.02s  2err
+  [ 239/743] ✅ Tape_Deck                                      0.04s
+  [ 240/743] ⚠  Greyt2                                         0.02s  2err
+  [ 241/743] ⚠  FACT75RB                                       0.18s  6err
+  [ 242/743] ⚠  Apl_Inspirat_320                               0.02s  3err
+  [ 243/743] ⚠  iPodMod2 Theme                                 0.03s  1err
+  [ 244/743] ⚠  iPodMod2                                       0.03s  1err
+  [ 245/743] ⚠  AbsoluteBlack320                               0.02s  2err
+  [ 246/743] ⚠  Vaders                                         0.17s  1err
+  [ 247/743] ⚠  Aero                                           0.03s  5err
+  [ 248/743] ⚠  AeroY                                          0.03s  5err
+  [ 249/743] ⚠  AeroG                                          0.03s  5err
+  [ 250/743] ✅ E200_Steel_2.1 (320x240)                       0.03s
+  [checkpoint saved]
+  [ 251/743] ⚠  Air_Broken2                                    0.03s  1err
+  [ 252/743] ✅ Glassy Chocolate                               0.04s
+  [ 253/743] ⚠  PodBlue                                        0.01s  3err
+  [ 254/743] ⚠  Magnolia                                       0.04s  3err
+  [ 255/743] ⚠  RBxB                                           0.02s  2err
+  [ 256/743] ⚠  RBx                                            0.02s  2err
+  [ 257/743] ✅ BlackNGreen_Glass                              0.02s
+  [ 258/743] ✅ BlacknBlue_Glass_2                             0.02s
+  [ 259/743] ⚠  Simple_Blue                                    0.02s  2err
+  [ 260/743] ⚠  Rockblack                                      0.04s  2err
+  [ 261/743] ⚠  NewMetal7                                      0.04s  1err
+  [ 262/743] ⚠  AroundtheLake                                  0.05s  5err
+  [ 263/743] ⚠  TwoForty4                                      0.03s  1err
+  [ 264/743] ✅ Glassy Purple                                  0.03s
+  [ 265/743] ⚠  FP_Chicago                                     0.03s  5err
+  [ 266/743] ✅ muchinfo                                       0.0s
+  [ 267/743] ✅ Interstellar                                   0.07s  2warn
+  [ 268/743] ⚠  Sky                                            0.02s  1err
+  [ 269/743] ⚠  Purple_Glow_V3                                 0.02s  3err
+  [ 270/743] ⚠  Red_Glow_V3                                    0.03s  3err
+  [ 271/743] ⚠  yellow_maple                                   0.04s  4err
+  [ 272/743] ⚠  red_leaves                                     0.04s  4err
+  [ 273/743] ⚠  Sliders                                        0.02s  1err
+  [ 274/743] ⚠  SlidersInv                                     0.02s  1err
+  [ 275/743] ⚠  Green_circuit                                  0.04s  4err
+  [ 276/743] ⚠  BlackNRed                                      0.03s  2err
+  [ 277/743] ⚠  BlackNGreen                                    0.03s  2err
+  [ 278/743] ✅ NewCatcherWT                                   0.02s
+  [ 279/743] ✅ TwoForty3                                      0.03s
+  [ 280/743] ⚠  material_design 320x240                        0.02s  2err
+  [ 281/743] ⚠  blue_sea                                       0.03s  2err
+  [ 282/743] ⚠  pink_petal                                     0.03s  2err
+  [ 283/743] ⚠  yellow_rose                                    0.03s  1err
+  [ 284/743] ✅ Glassy Multi                                   0.03s
+  [ 285/743] ✅ GlassyCircuit                                  0.03s
+  [ 286/743] ⚠  FP_Paris                                       0.04s  4err
+  [ 287/743] ⚠  FP_Wave2                                       0.04s  5err
+  [ 288/743] ⚠  Greyt                                          0.02s  1err
+  [ 289/743] ⚠  boxes 2                                        0.02s  3err
+  [ 290/743] ✅ NewCatcherWP                                   0.02s
+  [ 291/743] ⚠  LCARS4                                         0.05s  1err
+  [ 292/743] ✅ NewCatcherBG                                   0.02s
+  [ 293/743] ✅ Flow                                           0.03s
+  [ 294/743] ✅ FlowB                                          0.02s
+  [ 295/743] ✅ NewCatcherWG                                   0.02s
+  [ 296/743] ✅ NewCatcherWR                                   0.02s
+  [ 297/743] ✅ NewCatcherBB                                   0.02s
+  [ 298/743] ✅ NewCatcherWB                                   0.02s
+  [ 299/743] ✅ NewCatcherBA                                   0.02s
+  [ 300/743] ✅ NewCatcherRB                                   0.03s
+  [checkpoint saved]
+  [ 301/743] ✅ NewCatcherBlack                                0.02s
+  [ 302/743] ⚠  TerminalTwo                                    0.0s  8err
+  [ 303/743] ⚠  haZZard (updated)                              0.04s  2err
+  [ 304/743] ⚠  Pictures                                       0.06s  12err
+  [ 305/743] ✅ scenicpod                                      0.03s
+  [ 306/743] ⚠  (Not) Gray                                     0.03s  4err
+  [ 307/743] ⚠  EightV1.2E                                     0.01s  3err
+  [ 308/743] ⚠  EightV1.2D                                     0.01s  4err
+  [ 309/743] ⚠  EightV1.2C                                     0.01s  4err
+  [ 310/743] ⚠  EightV1.2B                                     0.01s  4err
+  [ 311/743] ⚠  EightV1.2A                                     0.02s  4err
+  [ 312/743] ⚠  FP_London                                      0.04s  5err
+  [ 313/743] ⚠  FP_Shanghai                                    0.04s  5err
+  [ 314/743] ✅ x8-2                                           0.01s
+  [ 315/743] ⚠  Narush                                         0.02s  1err
+  [ 316/743] ✅ Redux (128x160)                                0.01s  1warn
+  [ 317/743] ⚠  LeBoillium_320x240                             0.07s  2err
+  [ 318/743] ✅ GkTxTg                                         0.03s  2warn
+  [ 319/743] ⚠  Kyo_Rocked_320                                 0.02s  1err
+  [ 320/743] ⚠  carbon_plus_alt                                0.04s  3err
+  [ 321/743] ⚠  Electric Bars Of Colour 320                    0.03s  2err
+  [ 322/743] ✅ BlueTheme                                      0.02s  3warn
+  [ 323/743] ⚠  Fuzion_Light (320x240)                         0.02s  4err
+  [ 324/743] ⚠  TwoForty2a                                     0.04s  1err
+  [ 325/743] ✅ TwoForty2                                      0.04s
+  [ 326/743] ✅ NewMetal4                                      0.06s  3warn
+  [ 327/743] ⚠  Blackboard                                     0.02s  1err
+  [ 328/743] ⚠  Lavenia-Reincarnation                          0.04s  2err
+  [ 329/743] ⚠  Plastic                                        0.04s  1err
+  [ 330/743] ⚠  NewMetal3                                      0.05s  1err
+  [ 331/743] ✅ BrushedGold320                                 0.05s  2warn
+  [ 332/743] ⚠  breeze                                         0.02s  4err
+  [ 333/743] ⚠  slant reborn                                   0.02s  1err
+  [ 334/743] ⚠  PlainSimple                                    0.01s  1err
+  [ 335/743] ⚠  IBLike                                         0.03s  3err
+  [ 336/743] ⚠  beebox320                                      0.03s  1err
+  [ 337/743] ✅ Frostbox Purple                                0.04s
+  [ 338/743] ✅ Redux (220x176)                                0.02s  1warn
+  [ 339/743] ⚠  Smooth2                                        0.02s  1err
+  [ 340/743] ✅ AArdvark2                                      0.01s
+  [ 341/743] ⚠  Air Black 2                                    0.04s  1err
+  [ 342/743] ⚠  ART in Green 320x240                           0.03s  2err
+  [ 343/743] ⚠  ART in Red 320x240                             0.04s  2err
+  [ 344/743] ⚠  Air 320 Yellow                                 0.02s  1err
+  [ 345/743] ⚠  ART in Blue 320x240                            0.03s  2err
+  [ 346/743] ✅ AberrockV2                                     0.04s
+  [ 347/743] ⚠  BlackOnGreen2C                                 0.02s  2err
+  [ 348/743] ⚠  HiPodDarkNotNano                               0.02s  1err
+  [ 349/743] ✅ AirBlack                                       0.03s  1warn
+  [ 350/743] ⚠  air320                                         0.06s  2err
+  [checkpoint saved]
+  [ 351/743] ⚠  Air White                                      0.03s  1err
+  [ 352/743] ⚠  Air Yellow 2                                   0.04s  1err
+  [ 353/743] ⚠  Air 320 Turquoise                              0.02s  1err
+  [ 354/743] ⚠  Alternative2p                                  0.01s  1err
+  [ 355/743] ⚠  Alternative2                                   0.01s  1err
+  [ 356/743] ⚠  Smooth                                         0.01s  1err
+  [ 357/743] ⚠  AirWhite2                                      0.02s  3err
+  [ 358/743] ⚠  AirGreen                                       0.03s  2err
+  [ 359/743] ✅ CabbieV7BW                                     0.04s  1warn
+  [ 360/743] ⚠  Sentinel320                                    0.03s  4err
+  [ 361/743] ✅ SilverWabbie320                                0.03s
+  [ 362/743] ⚠  DancePuffDuo                                   0.01s  3err
+  [ 363/743] ⚠  Crisp                                          0.02s  4err
+  [ 364/743] ✅ HandScribbleArt320                             0.01s
+  [ 365/743] ⚠  GkTxT_g                                        0.05s  1err
+  [ 366/743] ⚠  GoldRush                                       0.02s  2err
+  [ 367/743] ✅ water_paper                                    0.03s
+  [ 368/743] ✅ WhiteAndGrey                                   0.03s
+  [ 369/743] ⚠  Redline                                        0.04s  2err
+  [ 370/743] ✅ CNI_Silver                                     0.02s
+  [ 371/743] ✅ Rhombic-Gold                                   0.02s
+  [ 372/743] ✅ Rhombic-Red                                    0.03s
+  [ 373/743] ✅ Rhombic-Green                                  0.03s
+  [ 374/743] ⚠  Colours9                                       0.01s  3err
+  [ 375/743] ⚠  rockit-lb                                      0.02s  5err
+  [ 376/743] ✅ CNI Aquamarine [fixed]                         0.03s
+  [ 377/743] ⚠  alternative2r                                  0.01s  1err
+  [ 378/743] ⚠  Planet                                         0.04s  3err
+  [ 379/743] ✅ Tubes                                          0.02s  1warn
+  [ 380/743] ⚠  CudaRed320                                     0.02s  1err
+  [ 381/743] ⚠  Lightning                                      0.03s  4err
+  [ 382/743] ⚠  CudaBlue320                                    0.03s  1err
+  [ 383/743] ⚠  Road                                           0.04s  4err
+  [ 384/743] ⚠  RED320                                         0.02s  1err
+  [ 385/743] ✅ Failsafe Extended                              0.01s
+  [ 386/743] ⚠  SeaSky                                         0.03s  4err
+  [ 387/743] ⚠  Forest                                         0.03s  4err
+  [ 388/743] ⚠  Drop                                           0.04s  3err
+  [ 389/743] ✅ CabbieV9ZB                                     0.02s  1warn
+  [ 390/743] ⚠  FP_GoldenLandscape                             0.04s  5err
+  [ 391/743] ⚠  Woods                                          0.03s  4err
+  [ 392/743] ⚠  Beansprout                                     0.02s  4err
+  [ 393/743] ✅ Film                                           0.02s
+  [ 394/743] ✅ Simplex                                        0.04s  2warn
+  [ 395/743] ✅ CabbieV8W                                      0.04s  1warn
+  [ 396/743] ✅ styleblue320                                   0.02s
+  [ 398/743] ⚠  Friskys3B                                      0.05s  7err
+  [ 399/743] ⚠  Friskys3                                       0.05s  12err
+  [ 400/743] ✅ Sudan For 3.13                                 0.03s
+  [checkpoint saved]
+  [ 401/743] ⚠  DroidMaterial_Brown                            0.02s  3err
+  [ 402/743] ⚠  GoldY                                          0.04s  2err
+  [ 403/743] ⚠  BlueOnBlack2C                                  0.02s  2err
+  [ 404/743] ⚠  BlueOnBlack2V                                  0.02s  2err
+  [ 405/743] ⚠  CrillumB                                       0.02s  1err
+  [ 406/743] ⚠  Rockster320                                    0.02s  2err
+  [ 407/743] ⚠  OrangeOnBlack                                  0.02s  2err
+  [ 408/743] ⚠  BlueOnBlack                                    0.02s  2err
+  [ 409/743] ⚠  Rockbox Blue                                   0.02s  2err
+  [ 410/743] ⚠  RedOnWhite                                     0.01s  2err
+  [ 411/743] ⚠  MinimalY                                       0.01s  6err
+  [ 412/743] ⚠  GreenOnBlack                                   0.01s  2err
+  [ 413/743] ✅ SilverGreen320                                 0.03s
+  [ 414/743] ⚠  SilverOrange320                                0.03s  2err
+  [ 415/743] ✅ SilverPurple320                                0.02s
+  [ 416/743] ✅ Clean_Light                                    0.02s
+  [ 417/743] ⚠  Sport_X320                                     0.04s  3err
+  [ 418/743] ⚠  GreenOnWhite                                   0.01s  2err
+  [ 419/743] ✅ Brass Monkey                                   0.02s
+  [ 420/743] ✅ Exit2                                          0.01s
+  [ 421/743] ⚠  KyoRockedOrange                                0.03s  1err
+  [ 422/743] ⚠  kyrockedblue                                   0.03s  1err
+  [ 423/743] ⚠  KyoRockedGreen                                 0.03s  1err
+  [ 424/743] ⚠  Colours4                                       0.01s  1err
+  [ 425/743] ⚠  ReduxReduxColour                               0.04s  1err
+  [ 426/743] ⚠  Digital2                                       0.02s  1err
+  [ 427/743] ✅ Dark_lines2                                    0.02s
+  [ 428/743] ✅ Rockboxed_plus                                 0.01s
+  [ 430/743] ⚠  Colours2                                       0.02s  2err
+  [ 431/743] ✅ GreenOnGreen                                   0.02s
+  [ 534/743] ⚠  Corrosion                                      0.05s  2err
+  [ 646/743] ⚠  Rock Beats                                     0.02s  1err
+  [ 647/743] ✅ Cabbie Classic                                 0.02s
+  [ 648/743] ✅ RockboxPlay                                    0.01s
+  [ 649/743] ⚠  OptimalInfo                                    0.02s  1err
+  [ 650/743] ⚠  AF_Remote                                      0.03s  2err
+  [checkpoint saved]
+  [ 651/743] ⚠  AF_Black                                       0.03s  3err
+  [ 652/743] ✅ AF_Squeeze                                     0.05s
+  [ 653/743] ⚠  AF_Flow                                        0.04s  6err
+  [ 654/743] ⚠  iDark                                          0.03s  1err
+  [ 683/743] ✅ Cabbie 3.0 Mod                                 0.02s
+  [ 684/743] ⚠  Housepets! Comic Fan-theme                     0.02s  4err
+  [ 694/743] ⚠  jBox                                           0.03s  2err
+  [ 695/743] ⚠  jBox White                                     0.02s  2err
+  [ 700/743] ⚠  AF_iAudio7                                     0.03s  2err
+  [checkpoint saved]
+  [ 732/743] ✅ Amarok_Plus2                                   0.03s
+  [ 734/743] ✅ Amarok                                         0.03s
+  [ 735/743] ✅ Deep sea                                       0.04s
+
+╔══════════════════════════════════════════════╗
+║  Done!   410 ok  |    36 failed  |   297 skipped  ║
+╚══════════════════════════════════════════════╝
+  HTML report : y1_themes/report.html
+  JSON report : y1_themes/report.json
+  Converted   : y1_themes/converted
+

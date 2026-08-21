@@ -1,0 +1,1158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rockbox Theme Converter · Innioasis Y1</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* ── Reset ──────────────────────────────────────────────────────────────── */
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{font-size:14px;scroll-behavior:smooth}
+
+/* ── Design tokens — innioasis palette ──────────────────────────────────── */
+:root {
+  color-scheme: light;
+
+  /* Innioasis light base */
+  --bg:         #F9F9FB;
+  --surface:    #FFFFFF;
+  --surface2:   #F2F2F5;
+  --border:     #E4E4E8;
+  --border2:    #D0D0D5;
+
+  /* Text */
+  --text:       #111114;
+  --text2:      #6B6B78;
+  --text3:      #A0A0AC;
+  --text-inv:   #FFFFFF;
+
+  /* Innioasis accent — warm indigo / slate blue matching the site vibe */
+  --accent:     #5856D6;   /* system purple / iOS vibe */
+  --accent-dim: #EEEEFF;
+  --accent-hov: #4644C4;
+
+  /* Status colors */
+  --green:      #34C759;
+  --green-dim:  #E9F9EF;
+  --red:        #FF3B30;
+  --red-dim:    #FFEEEE;
+  --amber:      #FF9500;
+  --amber-dim:  #FFF4E5;
+
+  /* Terminal (log pane stays dark) */
+  --term-bg:    #0D0F10;
+  --term-text:  #E8E6E1;
+  --term-green: #4EC94E;
+  --term-red:   #FF5555;
+  --term-dim:   #5A6370;
+  --term-head:  #FFFFFF;
+  --term-acc:   #5856D6;
+
+  --radius:     10px;
+  --radius-sm:  6px;
+  --radius-pill:20px;
+  --shadow:     0 1px 3px rgba(0,0,0,.08), 0 1px 2px rgba(0,0,0,.05);
+  --shadow-md:  0 4px 16px rgba(0,0,0,.10);
+  --font:       'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  --transition: 150ms ease;
+}
+
+body[data-theme="dark"] {
+  color-scheme: dark;
+  --bg:         #0C0E11;
+  --surface:    #14171B;
+  --surface2:   #1A1E23;
+  --border:     #2B3138;
+  --border2:    #3B424A;
+
+  --text:       #ECE8E1;
+  --text2:      #B0B7C0;
+  --text3:      #75808C;
+  --text-inv:   #0C0E11;
+
+  --accent-dim: #1E2330;
+  --accent-hov:  #6B68E5;
+
+  --shadow:     0 1px 3px rgba(0,0,0,.28), 0 1px 2px rgba(0,0,0,.16);
+  --shadow-md:  0 10px 28px rgba(0,0,0,.24);
+}
+
+body{font-family:var(--font);background:var(--bg);color:var(--text);
+     line-height:1.6;-webkit-font-smoothing:antialiased;min-height:100vh}
+
+/* ── Scrollbar ──────────────────────────────────────────────────────────── */
+::-webkit-scrollbar{width:5px;height:5px}
+::-webkit-scrollbar-track{background:transparent}
+::-webkit-scrollbar-thumb{background:var(--border2);border-radius:3px}
+
+/* ── Nav ────────────────────────────────────────────────────────────────── */
+nav {
+  position:sticky;top:0;z-index:100;
+  background:rgba(249,249,251,.85);
+  backdrop-filter:blur(12px);
+  -webkit-backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--border);
+  padding:0 24px;
+  display:flex;align-items:center;justify-content:space-between;
+  height:54px;
+}
+body[data-theme="dark"] nav{background:rgba(16,18,22,.88)}
+.nav-brand{display:flex;align-items:center;gap:10px;text-decoration:none}
+.nav-logo{width:28px;height:28px;display:block}
+.nav-title{font-size:.9rem;font-weight:600;color:var(--text);letter-spacing:-.02em}
+.nav-tabs{display:flex;gap:2px;background:var(--surface2);
+          border-radius:var(--radius-pill);padding:3px}
+.nav-tab{padding:5px 14px;border-radius:var(--radius-pill);
+         font-size:.78rem;font-weight:500;color:var(--text2);
+         cursor:pointer;border:none;background:transparent;
+         transition:all var(--transition);white-space:nowrap}
+.nav-tab.active,.nav-tab:hover{background:var(--surface);color:var(--text);
+                                box-shadow:var(--shadow)}
+.nav-right{display:flex;align-items:center;gap:10px}
+.api-pill{display:flex;align-items:center;gap:6px;
+          padding:5px 12px;border-radius:var(--radius-pill);
+          border:1px solid var(--border);background:var(--surface);
+          font-size:.72rem;color:var(--text2);cursor:pointer;
+          transition:border-color var(--transition)}
+.api-pill.online{border-color:var(--green)}
+.api-pill.offline{border-color:var(--red)}
+.api-pill.online .dot{background:var(--green);box-shadow:0 0 4px var(--green)}
+.api-pill.offline .dot{background:var(--red)}
+.dot{width:6px;height:6px;border-radius:50%;background:var(--text3);flex-shrink:0}
+        .theme-toggle{padding:7px 12px;border-radius:var(--radius-pill);border:1px solid var(--border);
+               background:var(--surface);color:var(--text2);font-family:var(--font);
+               font-size:.72rem;font-weight:500;cursor:pointer;white-space:nowrap;
+               transition:all var(--transition)}
+        .theme-toggle:hover{border-color:var(--border2);color:var(--text);background:var(--surface2)}
+
+/* ── Page ───────────────────────────────────────────────────────────────── */
+.page{max-width:1120px;margin:0 auto;padding:28px 24px 64px}
+
+/* ── Section heading ────────────────────────────────────────────────────── */
+.section-label{font-size:.65rem;font-weight:600;letter-spacing:.08em;
+               text-transform:uppercase;color:var(--text3);margin-bottom:8px}
+
+/* ── API bar ────────────────────────────────────────────────────────────── */
+.api-bar{display:flex;align-items:center;gap:10px;
+         padding:12px 16px;background:var(--surface);
+         border:1px solid var(--border);border-radius:var(--radius);
+         box-shadow:var(--shadow);margin-bottom:24px}
+.api-bar label{font-size:.72rem;color:var(--text2);white-space:nowrap;font-weight:500}
+.api-bar input{flex:1;border:1px solid var(--border);border-radius:var(--radius-sm);
+               background:var(--bg);color:var(--text);font-family:var(--font);
+               font-size:.82rem;padding:7px 12px;outline:none;min-width:0;
+               transition:border-color var(--transition)}
+.api-bar input:focus{border-color:var(--accent)}
+.btn-ghost{padding:7px 14px;border-radius:var(--radius-sm);border:1px solid var(--border);
+           background:var(--surface2);color:var(--text2);font-family:var(--font);
+           font-size:.72rem;font-weight:500;cursor:pointer;white-space:nowrap;
+           transition:all var(--transition)}
+.btn-ghost:hover{border-color:var(--border2);color:var(--text);background:var(--surface)}
+
+/* ── Grid ───────────────────────────────────────────────────────────────── */
+.grid{display:grid;grid-template-columns:400px 1fr;gap:20px;align-items:start}
+@media(max-width:860px){.grid{grid-template-columns:1fr}}
+
+/* ── Card ───────────────────────────────────────────────────────────────── */
+.card{background:var(--surface);border:1px solid var(--border);
+      border-radius:var(--radius);box-shadow:var(--shadow)}
+.card-head{padding:13px 16px;border-bottom:1px solid var(--border);
+           display:flex;align-items:center;justify-content:space-between}
+.card-head-label{font-size:.72rem;font-weight:600;color:var(--text2);
+                 letter-spacing:.04em;text-transform:uppercase}
+.card-badge{font-size:.65rem;padding:3px 8px;border-radius:var(--radius-pill);
+            background:var(--accent-dim);color:var(--accent);font-weight:500}
+.card-body{padding:16px}
+
+/* ── Fields ─────────────────────────────────────────────────────────────── */
+.field{margin-bottom:14px}
+.field:last-child{margin-bottom:0}
+.field > label{display:block;font-size:.72rem;font-weight:500;
+               color:var(--text2);margin-bottom:5px}
+.field .hint{font-size:.65rem;color:var(--text3);margin-top:4px}
+
+input[type=text],input[type=number],select,textarea{
+  width:100%;border:1px solid var(--border);border-radius:var(--radius-sm);
+  background:var(--bg);color:var(--text);font-family:var(--font);
+  font-size:.82rem;padding:8px 12px;outline:none;
+  transition:border-color var(--transition);appearance:none;-webkit-appearance:none}
+input[type=text]:focus,input[type=number]:focus,select:focus{border-color:var(--accent)}
+select{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' stroke='%23A0A0AC' stroke-width='1.5' fill='none' stroke-linecap='round'/%3E%3C/svg%3E");
+       background-repeat:no-repeat;background-position:right 10px center;
+       padding-right:30px;cursor:pointer;background-color:var(--surface);opacity:1}
+select option,
+select optgroup{
+  background-color:var(--surface) !important;
+  color:var(--text);
+  opacity:1;
+}
+select optgroup{
+  background-color:var(--surface2) !important;
+  color:var(--text2);
+}
+select option:checked,
+select option:hover{
+  background-color:var(--accent-dim) !important;
+  color:var(--text);
+}
+
+/* ── Drop zone ──────────────────────────────────────────────────────────── */
+.dropzone{position:relative;border:2px dashed var(--border);
+          border-radius:var(--radius);padding:20px 16px;
+          text-align:center;cursor:pointer;background:var(--bg);
+          transition:all var(--transition)}
+.dropzone:hover,.dropzone.drag-over{border-color:var(--accent);background:var(--accent-dim)}
+.dropzone input[type=file]{position:absolute;inset:0;opacity:0;cursor:pointer;
+                            width:100%;height:100%;padding:0}
+.dz-icon{font-size:1.5rem;margin-bottom:6px;opacity:.5}
+.dz-label{font-size:.78rem;color:var(--text2);font-weight:500}
+.dz-sub{font-size:.68rem;color:var(--text3);margin-top:2px}
+.dropzone.has-file{border-style:solid;border-color:var(--green);background:var(--green-dim)}
+.dropzone.has-file .dz-icon{opacity:1}
+.dropzone.has-file .dz-label{color:#1A7A32}
+
+/* ── Resolution picker ──────────────────────────────────────────────────── */
+.res-grid{display:grid;grid-template-columns:1fr 28px 1fr;gap:8px;align-items:center}
+.res-arrow{text-align:center;color:var(--accent);font-size:.9rem;padding-top:20px}
+.res-label{font-size:.65rem;color:var(--text3);margin-bottom:4px;font-weight:500}
+.res-custom{display:none;grid-template-columns:1fr 1fr;gap:6px;margin-top:6px}
+.res-custom.show{display:grid}
+.scale-badge{margin-top:8px;text-align:center;padding:5px;
+             border-radius:var(--radius-sm);background:var(--surface2);
+             font-size:.72rem;color:var(--text2);letter-spacing:.02em}
+.scale-badge.uniform{background:var(--green-dim);color:#1A7A32}
+.scale-badge.nonuniform{background:var(--amber-dim);color:#B36200}
+.scale-badge.invalid{background:var(--red-dim);color:var(--red)}
+
+/* ── Accordion ──────────────────────────────────────────────────────────── */
+.accordion-trigger{width:100%;display:flex;align-items:center;
+                   justify-content:space-between;background:none;border:none;
+                   border-top:1px solid var(--border);color:var(--text2);
+                   font-family:var(--font);font-size:.72rem;font-weight:600;
+                   padding:11px 0;cursor:pointer;letter-spacing:.06em;
+                   text-transform:uppercase;transition:color var(--transition)}
+.accordion-trigger:hover{color:var(--text)}
+.chevron{transition:transform var(--transition);font-size:.65rem;opacity:.6}
+.accordion-trigger.open .chevron{transform:rotate(180deg)}
+.accordion-body{display:none;padding-bottom:8px}
+.accordion-body.open{display:block}
+.field-2col{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+
+/* ── Convert button ─────────────────────────────────────────────────────── */
+.btn-convert{width:100%;margin-top:16px;padding:13px;
+             background:var(--accent);border:none;border-radius:var(--radius);
+             color:#fff;font-family:var(--font);font-size:.9rem;font-weight:600;
+             cursor:pointer;letter-spacing:-.01em;
+             display:flex;align-items:center;justify-content:center;gap:8px;
+             transition:background var(--transition),transform 80ms ease;
+             box-shadow:0 2px 8px rgba(88,86,214,.3)}
+.btn-convert:hover:not(:disabled){background:var(--accent-hov)}
+.btn-convert:active:not(:disabled){transform:scale(.99)}
+.btn-convert:disabled{opacity:.45;cursor:not-allowed;box-shadow:none}
+.spinner{width:14px;height:14px;border:2px solid rgba(255,255,255,.3);
+         border-top-color:#fff;border-radius:50%;animation:spin .7s linear infinite;display:none}
+.btn-convert.loading .spinner{display:block}
+@keyframes spin{to{transform:rotate(360deg)}}
+
+/* ── Progress ───────────────────────────────────────────────────────────── */
+.progress-wrap{margin-top:10px;height:3px;background:var(--border);
+               border-radius:2px;overflow:hidden;opacity:0;transition:opacity var(--transition)}
+.progress-wrap.show{opacity:1}
+.progress-bar{height:100%;width:0%;background:var(--accent);border-radius:2px;
+              transition:width .3s ease}
+.progress-bar.anim{width:35%;animation:ind 1.1s ease-in-out infinite}
+@keyframes ind{0%{transform:translateX(-100%)}100%{transform:translateX(400%)}}
+
+/* ── Terminal ───────────────────────────────────────────────────────────── */
+.term-card{display:flex;flex-direction:column;height:560px}
+.term-card .card-head{flex-shrink:0}
+.term-body{flex:1;overflow-y:auto;padding:14px 16px;
+           background:var(--term-bg);font-family:'JetBrains Mono','Consolas','Monaco',monospace;
+           font-size:.75rem;line-height:1.7;border-radius:0 0 var(--radius) var(--radius)}
+.log-line{white-space:pre-wrap;word-break:break-all}
+.log-ok{color:var(--term-green)}
+.log-info{color:var(--term-dim)}
+.log-head{color:var(--term-head);font-weight:600}
+.log-err{color:var(--term-red)}
+.log-acc{color:var(--term-acc)}
+.log-empty{color:var(--term-dim);padding:16px 0;font-size:.73rem}
+.cursor{display:inline-block;width:8px;height:13px;background:var(--term-green);
+        vertical-align:middle;margin-left:2px;animation:blink 1s step-end infinite}
+@keyframes blink{50%{opacity:0}}
+.term-controls{display:flex;gap:8px;align-items:center}
+.term-stat{font-size:.65rem;color:var(--text3)}
+
+/* ── Download button ────────────────────────────────────────────────────── */
+.btn-download{display:none;margin:10px 16px 14px;padding:11px;
+              background:var(--green-dim);border:1px solid var(--green);
+              border-radius:var(--radius-sm);color:#1A7A32;
+              font-family:var(--font);font-size:.82rem;font-weight:600;
+              cursor:pointer;text-align:center;text-decoration:none;
+              letter-spacing:-.01em;transition:all var(--transition)}
+.btn-download:hover{background:#D5F5DE}
+.btn-download.show{display:block}
+
+/* ── Compat table ───────────────────────────────────────────────────────── */
+.compat-table{width:100%;border-collapse:collapse;font-size:.75rem}
+.compat-table th{text-align:left;padding:6px 10px;font-size:.65rem;
+                 font-weight:600;color:var(--text3);letter-spacing:.06em;
+                 text-transform:uppercase;border-bottom:1px solid var(--border)}
+.compat-table td{padding:7px 10px;border-bottom:1px solid var(--border)}
+.compat-table tr:last-child td{border-bottom:none}
+.compat-table tr:hover td{background:var(--surface2)}
+.badge-uniform{display:inline-block;padding:2px 7px;border-radius:var(--radius-pill);
+               background:var(--green-dim);color:#1A7A32;font-size:.65rem;font-weight:600}
+.badge-nonuniform{display:inline-block;padding:2px 7px;border-radius:var(--radius-pill);
+                  background:var(--amber-dim);color:#B36200;font-size:.65rem;font-weight:600}
+.badge-portrait{display:inline-block;padding:2px 7px;border-radius:var(--radius-pill);
+                background:var(--accent-dim);color:var(--accent);font-size:.65rem;font-weight:600}
+.clickrow{cursor:pointer}
+.clickrow:hover td:first-child{color:var(--accent)}
+
+/* ── Validation panel ───────────────────────────────────────────────────── */
+.val-wrap{margin-top:10px;display:none}
+.val-wrap.show{display:block}
+.val-summary{padding:9px 14px;font-size:.72rem;font-weight:600;
+             display:flex;align-items:center;justify-content:space-between;
+             border-radius:var(--radius) var(--radius) 0 0;
+             border:1px solid var(--border)}
+.val-summary.err{background:var(--red-dim);color:var(--red);border-color:rgba(255,59,48,.25)}
+.val-summary.warn{background:var(--amber-dim);color:#B36200;border-color:rgba(255,149,0,.25)}
+.val-summary.ok{background:var(--green-dim);color:#1A7A32;border-color:rgba(52,199,89,.25)}
+.val-list{border:1px solid var(--border);border-top:none;
+          border-radius:0 0 var(--radius) var(--radius);
+          max-height:220px;overflow-y:auto;background:var(--surface)}
+.val-item{padding:10px 14px;border-bottom:1px solid var(--border);font-size:.74rem}
+.val-item:last-child{border-bottom:none}
+.val-row1{display:flex;align-items:center;gap:7px;margin-bottom:3px}
+.val-icon{font-size:.8rem;flex-shrink:0}
+.val-code{font-size:.62rem;padding:2px 6px;border-radius:3px;font-family:monospace;
+          background:var(--surface2);color:var(--text3)}
+.val-err  .val-code{background:var(--red-dim);color:var(--red)}
+.val-warn .val-code{background:var(--amber-dim);color:#B36200}
+.val-info .val-code{background:var(--accent-dim);color:var(--accent)}
+.val-file{font-size:.65rem;color:var(--text3);font-family:monospace;
+          margin-bottom:3px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.val-msg{color:var(--text2);line-height:1.5;white-space:pre-wrap}
+.val-fix{margin-top:5px;padding:5px 8px;background:var(--surface2);
+         border-radius:3px;font-size:.68rem;color:var(--text3);
+         border-left:2px solid var(--border2)}
+.val-fix b{color:var(--text2)}
+.btn-val{width:100%;margin-top:8px;padding:9px;background:var(--surface2);
+         border:1px solid var(--border);border-radius:var(--radius);
+         color:var(--text2);font-family:var(--font);font-size:.8rem;font-weight:500;
+         cursor:pointer;transition:all var(--transition)}
+.btn-val:hover:not(:disabled){border-color:var(--accent);color:var(--accent)}
+.btn-val:disabled{opacity:.4;cursor:not-allowed}
+
+/* ── Toast/* ── Toast ──────────────────────────────────────────────────────────────── */
+.toast{position:fixed;bottom:24px;right:24px;padding:10px 16px;
+       background:var(--surface);border:1px solid var(--border);
+       border-radius:var(--radius-sm);font-size:.78rem;color:var(--text);
+       opacity:0;transform:translateY(8px);transition:all .22s ease;
+       pointer-events:none;z-index:9999;max-width:320px;
+       box-shadow:var(--shadow-md)}
+.toast.show{opacity:1;transform:translateY(0)}
+.toast.ok{border-color:var(--green);color:#1A7A32}
+.toast.err{border-color:var(--red);color:var(--red)}
+</style>
+</head>
+<body>
+
+<!-- Nav -->
+<nav>
+  <a class="nav-brand" href="#">
+    <svg class="nav-logo" viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <rect width="28" height="28" rx="7" fill="#5856D6"/>
+      <text x="5" y="20" font-family="system-ui" font-weight="700" font-size="13" fill="white">RB</text>
+    </svg>
+    <span class="nav-title">Rockbox Converter</span>
+  </a>
+
+  <div class="nav-tabs">
+    <button class="nav-tab active" onclick="showTab('convert',this)">Convert</button>
+    <button class="nav-tab" onclick="showTab('compat',this)">Compatibility</button>
+    <button class="nav-tab" onclick="showTab('about',this)">About</button>
+  </div>
+
+  <div class="nav-right">
+    <button class="theme-toggle" id="themeBtn" onclick="toggleTheme()" aria-pressed="false">Dark</button>
+    <div class="api-pill checking" id="apiPill" onclick="checkApi()">
+      <span class="dot" id="dot"></span>
+      <span id="apiPillText">connecting…</span>
+    </div>
+  </div>
+</nav>
+
+<!-- Convert tab -->
+<div class="page" id="tab-convert">
+  <!-- API bar -->
+  <div class="api-bar">
+    <label>API</label>
+    <input type="text" id="apiUrl" value="http://localhost:8000"
+           placeholder="http://your-server:8000" spellcheck="false">
+    <button class="btn-ghost" onclick="checkApi()">Ping ↺</button>
+    <button class="btn-ghost" onclick="window.open(apiUrl()+'/docs','_blank')">Docs ↗</button>
+  </div>
+
+  <div class="grid">
+    <!-- Left panel -->
+    <div>
+      <div class="card">
+        <div class="card-head">
+          <span class="card-head-label">Theme Input</span>
+          <span class="card-badge">POST /convert</span>
+        </div>
+        <div class="card-body">
+
+          <!-- Drop zone -->
+          <div class="field">
+            <label>Theme ZIP</label>
+            <div class="dropzone" id="dz">
+              <input type="file" id="themeFile" accept=".zip" onchange="onFile(this)">
+              <div class="dz-icon">📦</div>
+              <div class="dz-label" id="dzLabel">Drop .zip here or click to browse</div>
+              <div class="dz-sub" id="dzSub">Rockbox theme archive</div>
+            </div>
+          </div>
+
+          <!-- Resolution -->
+          <div class="field">
+            <label>Resolution</label>
+            <div class="res-grid">
+              <div>
+                <div class="res-label">FROM</div>
+                <select id="srcSel" onchange="onSrcSel()">
+                  <optgroup label="Landscape (most common)">
+                    <option value="320x240" selected>320 × 240 — iPod Video / HiFi Walker</option>
+                    <option value="220x176">220 × 176 — iAudio X5 / Cowon D2</option>
+                    <option value="160x128">160 × 128 — Sansa Clip / iPod Nano 1G</option>
+                    <option value="128x96">128 × 96 — iFP-7xx / iPod Mini</option>
+                    <option value="112x64">112 × 64 — Sansa Clip Zip</option>
+                    <option value="96x64">96 × 64 — iPod Nano 2G</option>
+                    <option value="640x480">640 × 480 — Generic 480p</option>
+                  </optgroup>
+                  <optgroup label="Square">
+                    <option value="240x240">240 × 240 — Creative ZEN Mozaic</option>
+                    <option value="128x128">128 × 128 — iPod Shuffle / Clip+</option>
+                  </optgroup>
+                  <optgroup label="Portrait / Vertical">
+                    <option value="240x320">240 × 320 — Creative ZEN X-Fi / iriver H10</option>
+                    <option value="176x220">176 × 220 — Samsung YH-820</option>
+                    <option value="320x480">320 × 480 — Creative ZEN Vision</option>
+                    <option value="480x854">480 × 854 — Android DAPs</option>
+                  </optgroup>
+                  <optgroup label="Custom">
+                    <option value="custom">Custom…</option>
+                  </optgroup>
+                </select>
+                <div class="res-custom" id="srcCustom">
+                  <input type="number" id="srcW" value="320" min="1" max="9999"
+                         placeholder="W" oninput="updateScale()">
+                  <input type="number" id="srcH" value="240" min="1" max="9999"
+                         placeholder="H" oninput="updateScale()">
+                </div>
+              </div>
+
+              <div class="res-arrow">→</div>
+
+              <div>
+                <div class="res-label">TO</div>
+                <select id="dstSel" onchange="onDstSel()">
+                  <optgroup label="Innioasis Y1/Y2">
+                    <option value="480x360" selected>480 × 360 — Innioasis Y1 (360p)</option>
+                  </optgroup>
+                  <optgroup label="Landscape">
+                    <option value="320x240">320 × 240 — iPod Video (240p)</option>
+                    <option value="640x480">640 × 480 — 480p</option>
+                    <option value="220x176">220 × 176</option>
+                    <option value="160x128">160 × 128</option>
+                  </optgroup>
+                  <optgroup label="Portrait / Vertical">
+                    <option value="240x320">240 × 320 — Portrait</option>
+                    <option value="176x220">176 × 220 — Portrait</option>
+                    <option value="320x480">320 × 480 — Portrait</option>
+                    <option value="480x854">480 × 854 — Tall portrait</option>
+                  </optgroup>
+                  <optgroup label="Custom">
+                    <option value="custom">Custom…</option>
+                  </optgroup>
+                </select>
+                <div class="res-custom" id="dstCustom">
+                  <input type="number" id="dstW" value="480" min="1" max="9999"
+                         placeholder="W" oninput="updateScale()">
+                  <input type="number" id="dstH" value="360" min="1" max="9999"
+                         placeholder="H" oninput="updateScale()">
+                </div>
+              </div>
+            </div>
+            <div class="scale-badge uniform" id="scaleBadge">scale: 1.5000 × 1.5000 · uniform ✓</div>
+          </div>
+
+          <!-- Advanced -->
+          <div style="margin-top:4px">
+            <button class="accordion-trigger" onclick="toggleAcc(this)">
+              Advanced settings <span class="chevron">▼</span>
+            </button>
+            <div class="accordion-body">
+              <div class="field-2col" style="margin-top:8px">
+                <div class="field">
+                  <label>SD card prefix</label>
+                  <input type="text" id="rbPrefix" value="/sdcard">
+                  <div class="hint">Written into .cfg file paths</div>
+                </div>
+                <div class="field">
+                  <label>Output suffix</label>
+                  <input type="text" id="outSuffix" value="_360p">
+                  <div class="hint">Appended to ZIP filename</div>
+                </div>
+                <div class="field">
+                  <label>Image filter</label>
+                  <select id="imgFilter">
+                    <option value="LANCZOS" selected>LANCZOS — best quality</option>
+                    <option value="BILINEAR">BILINEAR</option>
+                    <option value="BICUBIC">BICUBIC</option>
+                    <option value="NEAREST">NEAREST — pixel art</option>
+                  </select>
+                </div>
+                <div class="field">
+                  <label>Icon threshold (px)</label>
+                  <input type="number" id="iconPx" value="32" min="8" max="128">
+                  <div class="hint">≤ this → NEAREST filter</div>
+                </div>
+                <div class="field" style="grid-column:1/-1">
+                  <label>Target device input</label>
+                  <label style="display:flex;align-items:center;gap:8px;cursor:pointer;
+                                font-size:.82rem;color:var(--text);font-weight:400;margin-top:2px">
+                    <input type="checkbox" id="hasTouchscreen"
+                           style="width:14px;height:14px;accent-color:var(--accent);cursor:pointer">
+                    Has touchscreen
+                  </label>
+                  <div class="hint">Enable touch region (%T) validation — off for Y1/iPod/click-wheel devices</div>
+                </div>
+              </div>
+
+              <button class="accordion-trigger" onclick="toggleAcc(this)">
+                CFG defaults <span class="chevron">▼</span>
+              </button>
+              <div class="accordion-body">
+                <div class="field-2col" style="margin-top:8px">
+                  <div class="field">
+                    <label>show icons</label>
+                    <select id="showIcons"><option value="off" selected>off</option><option value="on">on</option></select>
+                  </div>
+                  <div class="field">
+                    <label>statusbar</label>
+                    <select id="statusbar"><option value="off" selected>off</option><option value="on">on</option><option value="top">top</option><option value="bottom">bottom</option></select>
+                  </div>
+                  <div class="field">
+                    <label>scrollbar</label>
+                    <select id="scrollbar"><option value="off" selected>off</option><option value="on">on</option></select>
+                  </div>
+                  <div class="field">
+                    <label>selector type</label>
+                    <select id="selectorType">
+                      <option value="bar (inverse)" selected>bar (inverse)</option>
+                      <option value="bar (filled)">bar (filled)</option>
+                      <option value="pointer">pointer</option>
+                      <option value="color bar">color bar</option>
+                      <option value="gradient bar">gradient bar</option>
+                    </select>
+                  </div>
+                  <div class="field">
+                    <label>foreground color</label>
+                    <input type="text" id="fgColor" value="FFFFFF" maxlength="6">
+                  </div>
+                  <div class="field">
+                    <label>background color</label>
+                    <input type="text" id="bgColor" value="000000" maxlength="6">
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Convert -->
+          <button class="btn-convert" id="convertBtn" onclick="doConvert()">
+            <div class="spinner" id="spinner"></div>
+            <span id="btnLabel">Convert Theme</span>
+          </button>
+          <div class="progress-wrap" id="progressWrap">
+            <div class="progress-bar anim" id="progressBar"></div>
+          </div>
+
+          <button class="btn-val" id="valBtn" onclick="doValidate()">
+            ✓ Validate only — check for issues without converting
+          </button>
+
+          <div class="val-wrap" id="valWrap">
+            <div class="val-summary" id="valSummary">Validation Results</div>
+            <div class="val-list"   id="valList"></div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+
+    <!-- Right: log terminal -->
+    <div class="card term-card">
+      <div class="card-head">
+        <span class="card-head-label">Conversion Log</span>
+        <div class="term-controls">
+          <span class="term-stat" id="logStat"></span>
+          <button class="btn-ghost" onclick="clearLog()" style="padding:3px 10px;font-size:.68rem">clear</button>
+        </div>
+      </div>
+      <div class="term-body" id="termBody">
+        <div class="log-empty">No conversion yet.<span class="cursor"></span></div>
+      </div>
+      <a class="btn-download" id="dlBtn" download>↓ Download converted theme</a>
+    </div>
+  </div>
+</div>
+
+<!-- Compatibility tab -->
+<div class="page" id="tab-compat" style="display:none">
+  <div class="card">
+    <div class="card-head">
+      <span class="card-head-label">Resolution Compatibility</span>
+      <span class="card-badge">Target: 480 × 360 (Y1)</span>
+    </div>
+    <div class="card-body" style="padding:0">
+      <table class="compat-table">
+        <thead>
+          <tr>
+            <th>Source Resolution</th>
+            <th>Scale X</th>
+            <th>Scale Y</th>
+            <th>Type</th>
+            <th>Quality</th>
+            <th>Common devices</th>
+          </tr>
+        </thead>
+        <tbody id="compatBody"></tbody>
+      </table>
+    </div>
+  </div>
+  <p style="font-size:.72rem;color:var(--text3);margin-top:12px;padding-left:4px">
+    Click any row to pre-fill the converter with that source resolution.
+    ✅ Uniform scale produces best results. ⚠️ Non-uniform scale means aspect ratio changes.
+  </p>
+</div>
+
+<!-- About tab -->
+<div class="page" id="tab-about" style="display:none">
+  <div class="card">
+    <div class="card-body">
+      <div style="max-width:560px">
+        <h2 style="font-size:1rem;font-weight:600;margin-bottom:8px">Rockbox Theme Converter</h2>
+        <p style="font-size:.82rem;color:var(--text2);line-height:1.7;margin-bottom:16px">
+          Converts Rockbox themes between resolutions — skin file coordinates,
+          image dimensions, font references, and CFG path prefixes are all updated
+          automatically. Built for the Innioasis Y1 community.
+        </p>
+
+        <div class="section-label" style="margin-top:20px">Supported tags</div>
+        <div style="display:flex;flex-wrap:wrap;gap:6px;margin-bottom:16px">
+          <span id="tagList"></span>
+        </div>
+
+        <div class="section-label" style="margin-top:20px">API endpoints</div>
+        <table class="compat-table" style="margin-bottom:16px">
+          <thead><tr><th>Method</th><th>Path</th><th>Description</th></tr></thead>
+          <tbody>
+            <tr><td>GET</td><td>/</td><td>Health check</td></tr>
+            <tr><td>GET</td><td>/ui</td><td>This web interface</td></tr>
+            <tr><td>POST</td><td>/convert</td><td>Convert theme ZIP (multipart)</td></tr>
+            <tr><td>GET</td><td>/presets</td><td>Resolution presets</td></tr>
+            <tr><td>GET</td><td>/cfg-defaults</td><td>CFG key defaults</td></tr>
+            <tr><td>GET</td><td>/docs</td><td>Swagger UI</td></tr>
+          </tbody>
+        </table>
+
+        <div class="section-label">Run the server</div>
+        <pre style="background:var(--surface2);border:1px solid var(--border);border-radius:var(--radius-sm);padding:12px;font-size:.75rem;overflow-x:auto;margin-bottom:8px">pip install fastapi uvicorn python-multipart Pillow
+uvicorn rb_theme_converter_api:app --host 0.0.0.0 --port 8000</pre>
+
+        <p style="font-size:.75rem;color:var(--text3)">
+          Place <code style="background:var(--surface2);padding:1px 5px;border-radius:3px">rb_converter_frontend.html</code>
+          in the same folder as the server file and access it at
+          <code style="background:var(--surface2);padding:1px 5px;border-radius:3px">localhost:8000/ui</code>,
+          or open it directly in any browser and point the API URL field at your server.
+        </p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="toast" id="toast"></div>
+
+<script>
+// ═══════════════════════════════════════════════════════════════════════════
+// Data
+// ═══════════════════════════════════════════════════════════════════════════
+
+const RESOLUTIONS = [
+  {w:320,h:240,orient:'landscape',q:'uniform',devices:'iPod Video 5G-7G · HiFi Walker H2 · Surfans F20/F28 · AIGO EROS Q'},
+  {w:220,h:176,orient:'landscape',q:'warn',   devices:'iAudio X5 · Cowon D2'},
+  {w:160,h:128,orient:'landscape',q:'warn',   devices:'Sansa Clip · iPod Nano 1G'},
+  {w:128,h:96, orient:'landscape',q:'uniform',devices:'iFP-7xx · iPod Mini'},
+  {w:112,h:64, orient:'landscape',q:'warn',   devices:'Sansa Clip Zip'},
+  {w:96, h:64, orient:'landscape',q:'warn',   devices:'iPod Nano 2G'},
+  {w:640,h:480,orient:'landscape',q:'uniform',devices:'Generic 480p'},
+  {w:240,h:240,orient:'square',   q:'warn',   devices:'Creative ZEN Mozaic'},
+  {w:128,h:128,orient:'square',   q:'warn',   devices:'iPod Shuffle · Clip+'},
+  {w:240,h:320,orient:'portrait', q:'warn',   devices:'Creative ZEN X-Fi · iriver H10'},
+  {w:176,h:220,orient:'portrait', q:'warn',   devices:'Samsung YH-820'},
+  {w:320,h:480,orient:'portrait', q:'warn',   devices:'Creative ZEN Vision'},
+  {w:480,h:854,orient:'portrait', q:'warn',   devices:'Android DAPs'},
+];
+
+const DST_W=480,DST_H=360;
+
+const TAGS = ['%V','%VB','%Vl','%Vi','%xl','%x','%Cl','%pb','%pv','%bl','%pL','%pR','%T','%dr','%e','%pm','%Lb'];
+
+// ═══════════════════════════════════════════════════════════════════════════
+// Tabs
+// ═══════════════════════════════════════════════════════════════════════════
+
+function showTab(id, btn) {
+  ['convert','compat','about'].forEach(t => {
+    document.getElementById('tab-'+t).style.display = t===id ? '' : 'none';
+  });
+  document.querySelectorAll('.nav-tab').forEach(b => b.classList.toggle('active', b===btn));
+}
+
+// ═══════════════════════════════════════════════════════════════════════════
+// Theme
+// ═══════════════════════════════════════════════════════════════════════════
+
+const THEME_KEY = 'rb-theme';
+
+function applyTheme(theme, persist = true) {
+  const next = theme === 'dark' ? 'dark' : 'light';
+  document.body.dataset.theme = next;
+  document.documentElement.style.colorScheme = next;
+  const btn = document.getElementById('themeBtn');
+  if (btn) {
+    btn.textContent = next === 'dark' ? 'Dark' : 'Light';
+    btn.setAttribute('aria-pressed', String(next === 'dark'));
+  }
+  if (persist) {
+    try { localStorage.setItem(THEME_KEY, next); } catch {}
+  }
+}
+
+function initTheme() {
+  let stored = null;
+  try { stored = localStorage.getItem(THEME_KEY); } catch {}
+  const prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+  applyTheme(stored || (prefersDark ? 'dark' : 'light'), false);
+}
+
+function toggleTheme() {
+  applyTheme(document.body.dataset.theme === 'dark' ? 'light' : 'dark');
+}
+
+// ═══════════════════════════════════════════════════════════════════════════
+// API status
+// ═══════════════════════════════════════════════════════════════════════════
+
+function apiUrl() { return document.getElementById('apiUrl').value.replace(/\/$/,''); }
+
+async function watchFiles(){
+  try{
+    const res=await fetch(apiUrl()+'/watch',{cache:'no-store',signal:AbortSignal.timeout(15000)});
+    if(res.ok && (await res.text()).trim()==='reload'){
+      location.reload();
+      return;
+    }
+  }catch{}
+  setTimeout(watchFiles,1000);
+}
+
+async function checkApi() {
+  const pill = document.getElementById('apiPill');
+  const txt  = document.getElementById('apiPillText');
+  pill.className = 'api-pill checking';
+  txt.textContent = 'checking…';
+  try {
+    const r = await fetch(apiUrl()+'/', {signal:AbortSignal.timeout(4000)});
+    if (r.ok) {
+      pill.className = 'api-pill online';
+      txt.textContent = 'online';
+    } else throw new Error(r.status);
+  } catch {
+    pill.className = 'api-pill offline';
+    txt.textContent = 'offline';
+  }
+}
+initTheme();
+checkApi();
+setInterval(checkApi, 30000);
+document.getElementById('apiUrl').addEventListener('change', checkApi);
+watchFiles();
+
+// ═══════════════════════════════════════════════════════════════════════════
+// Resolution
+// ═══════════════════════════════════════════════════════════════════════════
+
+const SRC_MAP = {};
+const DST_MAP = {};
+// Build map from option values
+document.querySelectorAll('#srcSel option').forEach(o=>{
+  if(o.value!='custom'){const[w,h]=o.value.split('x').map(Number);SRC_MAP[o.value]=[w,h];}
+});
+document.querySelectorAll('#dstSel option').forEach(o=>{
+  if(o.value!='custom'){const[w,h]=o.value.split('x').map(Number);DST_MAP[o.value]=[w,h];}
+});
+
+function onSrcSel(){
+  const v = document.getElementById('srcSel').value;
+  const c = document.getElementById('srcCustom');
+  c.classList.toggle('show', v==='custom');
+  if(v!=='custom'){const[w,h]=SRC_MAP[v];document.getElementById('srcW').value=w;document.getElementById('srcH').value=h;}
+  updateScale();
+}
+function onDstSel(){
+  const v = document.getElementById('dstSel').value;
+  const c = document.getElementById('dstCustom');
+  c.classList.toggle('show', v==='custom');
+  if(v!=='custom'){const[w,h]=DST_MAP[v];document.getElementById('dstW').value=w;document.getElementById('dstH').value=h;}
+  updateScale();
+}
+
+function getSrc(){
+  const v=document.getElementById('srcSel').value;
+  if(v!=='custom') return SRC_MAP[v]||[320,240];
+  return [+document.getElementById('srcW').value,+document.getElementById('srcH').value];
+}
+function getDst(){
+  const v=document.getElementById('dstSel').value;
+  if(v!=='custom') return DST_MAP[v]||[480,360];
+  return [+document.getElementById('dstW').value,+document.getElementById('dstH').value];
+}
+
+function updateScale(){
+  const [sw,sh]=getSrc(),[dw,dh]=getDst();
+  const el=document.getElementById('scaleBadge');
+  if(!sw||!sh||!dw||!dh||sw<=0||sh<=0){el.className='scale-badge invalid';el.textContent='invalid resolution';return;}
+  const sx=(dw/sw).toFixed(4),sy=(dh/sh).toFixed(4);
+  const uniform=sx===sy;
+  el.className='scale-badge '+(uniform?'uniform':'nonuniform');
+  el.textContent=`scale: ${sx} × ${sy}${uniform?' · uniform ✓':' · non-uniform ⚠'}`;
+}
+
+// ═══════════════════════════════════════════════════════════════════════════
+// File drop
+// ═══════════════════════════════════════════════════════════════════════════
+
+let currentFile=null;
+const dz=document.getElementById('dz');
+dz.addEventListener('dragover',e=>{e.preventDefault();dz.classList.add('drag-over')});
+dz.addEventListener('dragleave',()=>dz.classList.remove('drag-over'));
+dz.addEventListener('drop',e=>{e.preventDefault();dz.classList.remove('drag-over');if(e.dataTransfer.files[0])setFile(e.dataTransfer.files[0]);});
+
+function onFile(input){if(input.files[0])setFile(input.files[0]);}
+function setFile(f){
+  if(!f.name.endsWith('.zip')){toast('Only .zip files supported','err');return;}
+  currentFile=f;
+  dz.classList.add('has-file');
+  document.getElementById('dzLabel').textContent=f.name;
+  document.getElementById('dzSub').textContent=(f.size/1024).toFixed(1)+' KB';
+  log(`Loaded: ${f.name}  (${(f.size/1024).toFixed(1)} KB)`,'log-info');
+}
+
+// ═══════════════════════════════════════════════════════════════════════════
+// Log terminal
+// ═══════════════════════════════════════════════════════════════════════════
+
+let logCount=0;
+function log(msg,cls='log-ok'){
+  const body=document.getElementById('termBody');
+  body.querySelector('.log-empty')?.remove();
+  const line=document.createElement('div');
+  line.className='log-line '+cls;
+  line.textContent=msg;
+  body.appendChild(line);
+  body.scrollTop=body.scrollHeight;
+  logCount++;
+  document.getElementById('logStat').textContent=logCount+' lines';
+}
+function clearLog(){
+  document.getElementById('termBody').innerHTML='<div class="log-empty">Log cleared.<span class="cursor"></span></div>';
+  logCount=0;document.getElementById('logStat').textContent='';
+}
+function classifyLog(m){
+  const l=m.toLowerCase();
+  if(l.includes('[img'))return'log-info';
+  if(l.includes('[cfg')||l.includes('[skin')||l.includes('[copy'))return'log-info';
+  if(m.includes('✅')||l.includes('saved')||l.includes('done'))return'log-acc';
+  if(m.includes('❌')||l.includes('error')||l.includes('fail'))return'log-err';
+  if(l.startsWith('scale')||l.startsWith('font remap')||l.startsWith('▶'))return'log-head';
+  return'log-ok';
+}
+
+// ═══════════════════════════════════════════════════════════════════════════
+// Convert
+// ═══════════════════════════════════════════════════════════════════════════
+
+async function doConvert(){
+  if(!currentFile){toast('Select a theme ZIP first','err');return;}
+  const [sw,sh]=getSrc(),[dw,dh]=getDst();
+  if(!sw||!sh||!dw||!dh){toast('Invalid resolution','err');return;}
+  if(sw===dw&&sh===dh){toast('Source and target are the same','err');return;}
+
+  // Quick API check
+  try{ await fetch(apiUrl()+'/',{signal:AbortSignal.timeout(3000)});}
+  catch{toast('Cannot reach API — is the server running?','err');return;}
+
+  setBusy(true); clearLog();
+  log(`▶  ${currentFile.name}   [${sw}×${sh} → ${dw}×${dh}]`,'log-head');
+
+  const fd=new FormData();
+  fd.append('theme',      currentFile);
+  fd.append('src_w',      sw); fd.append('src_h',sh);
+  fd.append('dst_w',      dw); fd.append('dst_h',dh);
+  fd.append('rockbox_prefix', document.getElementById('rbPrefix').value);
+  fd.append('output_suffix',  document.getElementById('outSuffix').value);
+  fd.append('img_filter',     document.getElementById('imgFilter').value);
+  fd.append('icon_max_px',    document.getElementById('iconPx').value);
+  fd.append('has_touchscreen', document.getElementById('hasTouchscreen').checked);
+  fd.append('show_icons',     document.getElementById('showIcons').value);
+  fd.append('statusbar',      document.getElementById('statusbar').value);
+  fd.append('scrollbar',      document.getElementById('scrollbar').value);
+  fd.append('selector_type',  document.getElementById('selectorType').value);
+  fd.append('foreground_color',document.getElementById('fgColor').value);
+  fd.append('background_color',document.getElementById('bgColor').value);
+
+  const t0=Date.now();
+  try{
+    const res=await fetch(apiUrl()+'/convert',{method:'POST',body:fd});
+    const hLog=res.headers.get('X-Conversion-Log')||'';
+    if(hLog) hLog.split(';').forEach(l=>{const t=l.trim();if(t)log(t,classifyLog(t));});
+
+    if(!res.ok){
+      const err=await res.text();
+      log('── Server error ──','log-err');
+      err.split('\n').forEach(l=>{if(l.trim())log(l.trim(),'log-err');});
+      toast('Conversion failed — see log','err');
+      return;
+    }
+    const cd=res.headers.get('Content-Disposition')||'';
+    const fn=(cd.match(/filename[^;=\n]*=((['"]).*?\2|[^;\n]*)/))?.[1]?.replace(/['"]/g,'')
+             ||currentFile.name.replace('.zip','_360p.zip');
+    parseValHeaders(res.headers);
+    const blob=await res.blob();
+    const url=URL.createObjectURL(blob);
+    const elapsed=((Date.now()-t0)/1000).toFixed(1);
+    log(`✅  Done in ${elapsed}s — ${fn}`,'log-acc');
+    log(`    ${(blob.size/1024).toFixed(1)} KB`,'log-info');
+    const dl=document.getElementById('dlBtn');
+    dl.href=url; dl.download=fn;
+    dl.textContent=`↓  Download  ${fn}`;
+    dl.classList.add('show');
+    toast('Done — download ready ✓','ok');
+  } catch(e){
+    log('── Network error ──','log-err');
+    log(String(e),'log-err');
+    toast('Network error','err');
+  } finally {
+    setBusy(false);
+  }
+}
+
+function setBusy(on){
+  const btn=document.getElementById('convertBtn');
+  const lbl=document.getElementById('btnLabel');
+  const sp=document.getElementById('spinner');
+  const pw=document.getElementById('progressWrap');
+  btn.disabled=on; btn.classList.toggle('loading',on);
+  lbl.textContent=on?'Converting…':'Convert Theme';
+  pw.classList.toggle('show',on);
+  if(on){document.getElementById('dlBtn').classList.remove('show');}
+  else{document.getElementById('progressBar').classList.add('anim');}
+}
+
+// ═══════════════════════════════════════════════════════════════════════════
+// Accordion
+// ═══════════════════════════════════════════════════════════════════════════
+
+function toggleAcc(btn){
+  btn.classList.toggle('open');
+  btn.nextElementSibling.classList.toggle('open');
+}
+
+// ═══════════════════════════════════════════════════════════════════════════
+// Compat table
+// ═══════════════════════════════════════════════════════════════════════════
+
+function buildCompatTable(){
+  const tbody=document.getElementById('compatBody');
+  RESOLUTIONS.forEach(r=>{
+    const sx=(DST_W/r.w).toFixed(4), sy=(DST_H/r.h).toFixed(4);
+    const uniform=sx===sy;
+    const badge=uniform
+      ?'<span class="badge-uniform">uniform ✓</span>'
+      :'<span class="badge-nonuniform">non-uniform ⚠</span>';
+    const oBadge=r.orient==='portrait'
+      ?`<span class="badge-portrait">portrait</span>`
+      :`<span style="font-size:.72rem;color:var(--text3)">${r.orient}</span>`;
+    const tr=document.createElement('tr');
+    tr.className='clickrow';
+    tr.innerHTML=`
+      <td><strong>${r.w}×${r.h}</strong></td>
+      <td>${sx}</td><td>${sy}</td>
+      <td>${oBadge}</td><td>${badge}</td>
+      <td style="color:var(--text2)">${r.devices}</td>`;
+    tr.onclick=()=>{
+      // Pre-fill converter
+      const sel=document.getElementById('srcSel');
+      const val=r.w+'x'+r.h;
+      let found=false;
+      for(const opt of sel.options){if(opt.value===val){sel.value=val;found=true;break;}}
+      if(!found){sel.value='custom';document.getElementById('srcCustom').classList.add('show');
+                 document.getElementById('srcW').value=r.w;document.getElementById('srcH').value=r.h;}
+      updateScale();
+      showTab('convert',document.querySelectorAll('.nav-tab')[0]);
+      toast(`Source set to ${r.w}×${r.h}`,'ok');
+    };
+    tbody.appendChild(tr);
+  });
+}
+
+// ═══════════════════════════════════════════════════════════════════════════
+// About tab tags
+// ═══════════════════════════════════════════════════════════════════════════
+
+function buildAbout(){
+  const el=document.getElementById('tagList');
+  el.innerHTML=TAGS.map(t=>
+    `<span style="display:inline-block;padding:3px 8px;border-radius:4px;
+      background:var(--accent-dim);color:var(--accent);font-size:.72rem;
+      font-family:monospace;font-weight:500;margin:2px">${t}</span>`
+  ).join('');
+}
+
+// ═══════════════════════════════════════════════════════════════════════════
+// Toast
+// ═══════════════════════════════════════════════════════════════════════════
+
+let _tt=null;
+function toast(msg,type=''){
+  const el=document.getElementById('toast');
+  el.textContent=msg; el.className='toast '+type;
+  requestAnimationFrame(()=>el.classList.add('show'));
+  clearTimeout(_tt); _tt=setTimeout(()=>el.classList.remove('show'),3200);
+}
+
+// ═══════════════════════════════════════════════════════════════════════════
+// Validation
+// ═══════════════════════════════════════════════════════════════════════════
+
+function renderValidation(data) {
+  const wrap = document.getElementById('valWrap');
+  const summary = document.getElementById('valSummary');
+  const list = document.getElementById('valList');
+
+  const errors   = data.errors   || [];
+  const warnings = data.warnings || [];
+  const infos    = data.infos    || [];
+  const all = [...errors, ...warnings, ...infos];
+
+  wrap.classList.add('show');
+  summary.textContent = data.summary || 'No issues found';
+  summary.className = 'val-summary ' +
+    (errors.length ? 'err' : warnings.length ? 'warn' : 'ok');
+
+  list.innerHTML = '';
+  if (!all.length) {
+    list.innerHTML = '<div class="val-item" style="color:var(--text3);text-align:center;padding:14px">No issues detected ✓</div>';
+    return;
+  }
+  const ICONS = {error:'❌', warning:'⚠️', info:'ℹ️'};
+  all.forEach(w => {
+    const div = document.createElement('div');
+    div.className = `val-item val-${w.level==='error'?'err':w.level==='warning'?'warn':'info'}`;
+    div.innerHTML =
+      `<div class="val-row1">
+         <span class="val-icon">${ICONS[w.level]||'•'}</span>
+         <span class="val-code">${w.code}</span>
+       </div>
+       <div class="val-file">${w.file}</div>
+       <div class="val-msg">${w.message}</div>
+       ${w.fix ? `<div class="val-fix"><b>Fix:</b> ${w.fix}</div>` : ''}`;
+    list.appendChild(div);
+    // Mirror to terminal
+    const cls = w.level==='error' ? 'log-err' : w.level==='warning' ? 'log-head' : 'log-info';
+    const icon = {error:'❌', warning:'⚠ ', info:'ℹ '}[w.level]||'  ';
+    log(`${icon} [${w.code}] ${w.message.split('\n')[0]}`, cls);
+    if (w.fix) log(`   Fix: ${w.fix.slice(0,120)}`, 'log-info');
+  });
+}
+
+function parseValHeaders(headers) {
+  const ne = parseInt(headers.get('X-Validation-Errors')   || '0');
+  const nw = parseInt(headers.get('X-Validation-Warnings') || '0');
+  if (!ne && !nw) return;
+  const wrap    = document.getElementById('valWrap');
+  const summary = document.getElementById('valSummary');
+  const list    = document.getElementById('valList');
+  wrap.classList.add('show');
+  summary.className = 'val-summary ' + (ne ? 'err' : 'warn');
+  summary.textContent =
+    `${ne} error(s), ${nw} warning(s) — use Validate Only for details`;
+  list.innerHTML =
+    '<div class="val-item" style="color:var(--text3);padding:10px 14px;font-size:.72rem">' +
+    'Run <b>Validate Only</b> on the downloaded ZIP for a full report.</div>';
+}
+
+async function doValidate() {
+  if (!currentFile) { toast('Select a theme ZIP first', 'err'); return; }
+  try { await fetch(apiUrl()+'/', {signal:AbortSignal.timeout(3000)}); }
+  catch { toast('Cannot reach API', 'err'); return; }
+
+  const btn = document.getElementById('valBtn');
+  btn.disabled = true;
+  btn.textContent = 'Validating…';
+  log('── Validate only ──', 'log-head');
+
+  const [dw, dh] = getDst();
+  const fd = new FormData();
+  fd.append('theme',           currentFile);
+  fd.append('dst_w',           dw);
+  fd.append('dst_h',           dh);
+  fd.append('has_touchscreen', document.getElementById('hasTouchscreen').checked);
+
+  try {
+    const res = await fetch(apiUrl()+'/validate', {method:'POST', body:fd});
+    if (!res.ok) {
+      const err = await res.text();
+      log('Validation request failed: ' + err.slice(0,200), 'log-err');
+      toast('Validation failed — see log', 'err');
+      return;
+    }
+    const data = await res.json();
+    renderValidation(data);
+    if (data.valid) toast('No errors found ✓', 'ok');
+    else toast(`${(data.errors||[]).length} error(s) — see panel`, 'err');
+  } catch(e) {
+    toast('Error: ' + String(e), 'err');
+  } finally {
+    btn.disabled = false;
+    btn.textContent = '✓ Validate only — check for issues without converting';
+  }
+}
+
+// ═══════════════════════════════════════════════════════════════════════════
+// Init
+// ═══════════════════════════════════════════════════════════════════════════
+buildCompatTable();
+buildAbout();
+updateScale();
+</script>
+</body>
+</html>

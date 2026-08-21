@@ -1,0 +1,732 @@
+matched=689 skipped=0 failed=0 no_match=41
+
+OK        1ST_GEN_REMIX  ←  1ST_GEN_REMIX
+OK        240  ←  240
+OK        AAAudio  ←  AAAudio320
+OK        AAFreak  ←  AAFreak
+OK        AAPod  ←  aapod
+OK        AArdvark2  ←  AArdvark2
+OK        aberrockv2  ←  AberrockV2
+OK        AbsoluteBlack320  ←  AbsoluteBlack320
+OK        Abstraction  ←  Abstraction
+OK        adwaitapod  ←  adwaitapod
+OK        adwaitapod_dark  ←  adwaitapod dark
+OK        adwaitapod_dark_simplified  ←  adwaitapod dark Simplified
+OK        adwaitapod_dark_simplified_arcticons  ←  adwaitapod dark Simplified
+OK        adwaitapod_simplified  ←  adwaitapod Simplified
+OK        Aero  ←  Aero
+OK        AeroG  ←  AeroG
+OK        AeroY  ←  AeroY
+OK        AF_Black  ←  AF_Black
+OK        AF_Flow  ←  AF_Flow
+OK        AF_iAudio7  ←  AF_iAudio7
+OK        AF_Metal  ←  AF_Metal
+OK        AF_Remote  ←  AF_Remote
+OK        AF_Sand  ←  AF_Sand
+OK        AF_Satin  ←  AF_Satin
+OK        AF_Squeeze  ←  AF_Squeeze
+OK        AF_Wood  ←  AF_Wood
+OK        air  ←  Air_Broken2
+OK        AirBlack  ←  AirBlack
+OK        AirBlack2  ←  Air Black 2
+OK        AirBroken2  ←  Air_Broken2
+OK        AirGreen  ←  AirGreen
+NO_MATCH  AirTurquoise
+OK        AirWhite  ←  Air White
+OK        AirWhite2  ←  AirWhite2
+OK        airyellow  ←  Air Yellow 2
+OK        AirYellow2  ←  Air Yellow 2
+OK        alternative  ←  Alternative
+OK        alternative2  ←  Alternative2
+OK        alternative2p  ←  Alternative2p
+OK        alternative2r  ←  alternative2r
+OK        AluminArt  ←  AluminArt
+OK        amabee  ←  amabee320
+OK        amarok  ←  Amarok
+OK        amarok_lite  ←  Amarok_Lite
+OK        amarok_plus  ←  Amarok_Plus
+OK        amarok_plus2  ←  Amarok_Plus2
+OK        amarok_plus4  ←  Amarok_Plus4
+OK        Ambiance  ←  Ambiance320
+OK        Ambigen  ←  Ambigen320
+OK        AMusicPod  ←  AMusicPod
+OK        amusicpodds  ←  AMusicPod
+OK        analog  ←  Analog320
+OK        Apl_Inspirat  ←  Apl_Inspirat_320
+NO_MATCH  AR-150-2
+OK        arboxWidgets  ←  arboxWidgets
+OK        arc-en-ciel  ←  arc-en-ciel
+OK        aroundthelake  ←  AroundtheLake
+OK        arrows  ←  ArrowsBlue
+OK        arrowsBlue  ←  ArrowsBlue
+OK        ARTinBlue  ←  ART in Blue 320x240
+OK        ARTinGreen  ←  ART in Green 320x240
+OK        ARTinRed  ←  ART in Red 320x240
+OK        ARTinSilver  ←  ART in Silver
+OK        Ash  ←  Ash
+OK        Ash2  ←  ASH2
+OK        Ash3  ←  ASH3
+OK        Ash4  ←  ASH4
+OK        Ash5  ←  ASH5
+OK        AW200  ←  AW200
+OK        AW200glass  ←  AW200glass
+OK        Azure  ←  Azure1.1
+OK        BACKBONE  ←  BACKBONE
+OK        BACKBONE_CJK_V8  ←  BACKBONE
+OK        Basta  ←  Basta
+OK        BBL2R  ←  BBL2R
+OK        Beansprout  ←  Beansprout
+OK        Beaumont  ←  Beaumont320
+OK        beebox  ←  beebox320
+OK        BeoBox  ←  BeoBox
+OK        BigInfo  ←  Big Info
+OK        BigInfoAA  ←  BigInfoAA 320x240
+NO_MATCH  Bill V1
+OK        bill-2019  ←  bill-2019
+OK        bill-2020  ←  bill-2020
+OK        Black N Green  ←  BlackNGreen
+OK        Black N Red  ←  BlackNRed
+OK        BlackBoard  ←  Blackboard
+OK        BlacknBlue_Glass2  ←  BlacknBlue_Glass_2
+OK        BlacknGreen_Glass2  ←  BlackNGreen_Glass
+OK        BlackRoad  ←  Black Road (rewritten)
+OK        bloodbox  ←  Bloodbox Fixed
+OK        Blue Quilt  ←  BlueQuilt320
+OK        blue-mood  ←  BlueMoods320
+OK        blue_glow_v2  ←  Blue Glow
+OK        blue_sea  ←  blue_sea
+OK        BlueBlackness  ←  Blue_Blackness_320
+OK        BlueOnBlack  ←  BlueOnBlack
+OK        BlueOnBlack2C  ←  BlueOnBlack2C
+OK        BlueOnBlack2V  ←  BlueOnBlack2V
+OK        BlueRays  ←  BlueRays
+OK        bluesands  ←  bluesands
+OK        BlueSteel  ←  BlueSteel
+OK        Bluet2  ←  Bluet2
+OK        BlueTheme  ←  BlueTheme
+NO_MATCH  boeselhack_v320
+OK        BONES  ←  BONES
+OK        boofers  ←  Boofers
+OK        Bookshelf  ←  Bookshelf
+OK        boombox  ←  Boombox2
+OK        boombox2  ←  Boombox2
+OK        Boxagonal  ←  Boxagonal
+OK        boxes  ←  boxes
+OK        boxes2  ←  boxes 2
+OK        BP2  ←  BP2
+OK        BrassMonkey  ←  Brass Monkey
+OK        breeze  ←  breeze
+OK        breezepod_dark  ←  Breezepod Dark
+OK        breezepod_light  ←  Breezepod Light
+OK        BrushedGold  ←  BrushedGold320
+OK        brushedmetal  ←  BrushedMetal_Alt
+OK        brushedmetal_alt  ←  BrushedMetal_Alt
+OK        Brushedrobe  ←  BrushedRobe320
+OK        bunnyPod  ←  bunnyPod
+OK        C2B  ←  C2B
+OK        C3  ←  C3
+OK        C5  ←  C5
+OK        C6  ←  C6
+OK        C8  ←  C8
+OK        CabbieClassic  ←  Cabbie Classic
+OK        cabbiev2++  ←  Cabbie v2++
+OK        cabbiev21mod  ←  Cabbiev2.1mod2_2
+NO_MATCH  cabbiev3
+NO_MATCH  CabbieV3mod
+OK        cabbiev4  ←  cabbiev 4
+OK        CabbieV6B  ←  Cabbie V6B
+OK        cabbiev6g  ←  CabbieV6G
+OK        cabbiev6r  ←  Cabbie V6R
+OK        CabbieV7A2  ←  CabbieV7A2
+OK        cabbieV7B  ←  CabbieV7B
+OK        CabbieV7BW  ←  CabbieV7BW
+OK        cabbieV7G  ←  CabbieV7G
+OK        cabbieV7H  ←  CabbieV7H
+OK        cabbieV7PB  ←  CabbieV7PB
+OK        cabbieV7Y  ←  CabbieV7Y
+OK        cabbieV8G  ←  CabbieV8G
+OK        cabbieV8R  ←  CabbieV8R
+OK        CabbieV8W  ←  CabbieV8W
+OK        CabbieV9ZB  ←  CabbieV9ZB
+OK        carbon_plus  ←  carbon_plus_BigAA_unicode_bright
+OK        carbon_plus_A  ←  carbon_plus_alt
+OK        carbon_plus_BigAA_unicode_bright  ←  carbon_plus_BigAA_unicode_bright
+OK        carbon_plus_BigAA_unicode_dark  ←  carbon_plus_BigAA_unicode_Dark
+OK        CassettePod  ←  Cassette Pod
+NO_MATCH  cBrownPlastic_aware
+OK        CenterArt  ←  CenterArt
+OK        Christmas  ←  Christmas
+OK        Circular  ←  Circular
+OK        citrate  ←  Citrate 320x240
+NO_MATCH  Classical_Dark
+OK        Clean  ←  Clean_Light
+OK        cni_aquamarine  ←  CNI Aquamarine
+OK        cni_bluesheen  ←  CNI - Blue Sheen
+OK        cni_copper  ←  CNI - Copper
+OK        cni_goldenbrown  ←  CNI - Golden Brown
+OK        cni_greenzo  ←  CNI - Greenzo
+OK        cni_peaches  ←  CNI - Peaches
+OK        cni_silver  ←  CNI_Silver
+NO_MATCH  cni_strawberriesandcream
+OK        Colours4  ←  Colours4
+OK        Colours9  ←  Colours9
+OK        ColourWabbie  ←  ColourWabbie
+OK        Contours  ←  Contours
+OK        contrast  ←  contrast320
+OK        Corrosion  ←  Corrosion
+OK        Corruption  ←  Corruption
+OK        Cover240  ←  Cover240
+OK        CrazyBitMono  ←  CrazyBit Mono
+OK        cread  ←  cread320
+OK        Crillum  ←  Crillum
+OK        CrillumB  ←  CrillumB
+OK        Crisp  ←  Crisp
+OK        crowPod  ←  crowPod
+OK        Crunchy  ←  Crunchy
+OK        Cuda [Blue]  ←  CudaBlue320
+OK        Cuda [Red]  ←  CudaRed320
+OK        Cute  ←  Cute
+OK        cyan  ←  Cyan
+OK        DancePuffDuo  ←  DancePuffDuo
+OK        DAP-393  ←  DAP-393
+OK        Dark_Hack  ←  Dark Hack
+OK        dark_lines  ←  Dark_lines2
+OK        dark_lines2  ←  Dark_lines2
+OK        Darkglass  ←  DarkGlass320
+OK        Darkness  ←  Darkness 320
+OK        DeBalanced  ←  Debalanced
+OK        deep_sea  ←  Deep sea
+OK        Demon  ←  Demon
+OK        desertsands  ←  Desert Sands
+OK        DetailText  ←  DetailText
+OK        DGT anemone  ←  DGT Anemone
+OK        DGT bamboo  ←  DGT Bamboo
+OK        DGT blue anemone  ←  DGT Blue Anemone
+OK        DGT blue leaf  ←  DGT Blue Leaf
+OK        DGT bridge  ←  DGT_Bridge
+OK        DGT curled leaf  ←  DGT Curled Leaf
+OK        DGT deep  ←  DGT Deep
+OK        DGT desert  ←  DGT Desert
+OK        DGT forest  ←  DGT Forest
+OK        DGT infinity  ←  DGT infinity
+OK        DGT leaf  ←  DGT Leaf
+OK        DGT oak  ←  DGT Oak
+OK        DGT orange  ←  DGTOrange
+OK        DGT pebble  ←  DGT Pebble
+OK        DGT red anemone  ←  DGT Red Anemone
+NO_MATCH  DGT red leaves
+OK        DGT river  ←  DGT River
+OK        DGT soft coral  ←  DGT Soft Coral
+OK        DGT vista  ←  DGT Vista
+OK        die-bahn  ←  Die Bahn
+NO_MATCH  DigiCurve - Alpha
+OK        Digital  ←  Digital
+OK        Digital2  ←  Digital2
+OK        digitalRedux  ←  digitalRedux
+OK        digitalReduxDetox  ←  digitalReduxDetox
+OK        dolcemente  ←  Dolcemente
+OK        dolcemente2  ←  Dolcemente2
+OK        DriveBox  ←  DriveBox
+OK        droidmaterial_brown  ←  DroidMaterial_Brown
+OK        Drop  ←  Drop
+OK        dst  ←  dst
+OK        dst_dark  ←  dst_dark
+OK        Dusk  ←  Dusk
+NO_MATCH  e200_Steel_2.0
+OK        Eight  ←  EightV1.2E
+NO_MATCH  EightV1.1
+OK        EightV1.2A  ←  EightV1.2A
+OK        EightV1.2B  ←  EightV1.2B
+OK        EightV1.2C  ←  EightV1.2C
+OK        EightV1.2D  ←  EightV1.2D
+OK        EightV1.2E  ←  EightV1.2E
+OK        electricbarsofcolour  ←  Electric Bars Of Colour 320
+OK        Elem3  ←  Elem320V1.3
+OK        emandem  ←  emandem
+OK        entune_audio  ←  entune_audio
+OK        entune_audio_ext_font  ←  entune_audio_ext_font
+OK        Epilogue  ←  Epilogue
+OK        EpilogueRemix  ←  Epilogue Remix
+OK        EscapeBoD-black  ←  EscapeBod
+OK        Exit  ←  Exit
+OK        Exit2  ←  Exit2
+OK        FACT75RB  ←  FACT75RB
+OK        failsafe-extended  ←  Failsafe Extended
+OK        FarbeEin2  ←  FarbeEin2
+OK        film  ←  Film
+OK        flames  ←  Flames320
+OK        FleshAndBones  ←  FleshAndBones
+OK        Flow  ←  Flow
+OK        Flowb  ←  FlowB
+OK        Forest  ←  Forest
+OK        FP_2020C  ←  FP_2020
+OK        FP_Chicago  ←  FP_Chicago
+OK        FP_GoldenLandscape  ←  FP_GoldenLandscape
+OK        FP_London  ←  FP_London
+OK        FP_London2  ←  FP_london2
+OK        FP_Paris  ←  FP_Paris
+OK        FP_Shanghai  ←  FP_Shanghai
+OK        FP_Wave2  ←  FP_Wave2
+OK        Free-State  ←  Free-State-SBS
+OK        FreshOS  ←  FreshOS
+OK        FreshOS-Light  ←  FreshOS
+OK        FreshOSInstall  ←  FreshOS
+OK        Friskys3  ←  Friskys3
+OK        Friskys3B  ←  Friskys3B
+OK        FrostBoxV2  ←  Frost Box V2
+OK        FrostBoxV2Green  ←  Frost Box V2
+OK        FrostBoxV2Purple  ←  Frost Box V2
+OK        FrostBoxV2Red  ←  Frost Box V2
+OK        Fsc320  ←  Fsc320
+OK        FSM  ←  FSM(Flying Spaghetti Monster)
+OK        FullScreen  ←  FullScreen
+OK        FullTouchD2  ←  FullTouchD2
+NO_MATCH  FuzeMod
+OK        FuzeRock  ←  FuzeRock++
+OK        FuzeRock+  ←  FuzeRock++
+OK        Fuzion+Light  ←  Fuzion_Light (320x240)
+OK        GenericBlue  ←  Generic Blue
+OK        GenericGreen  ←  Generic Green
+OK        GkTxT  ←  GkTxT_g
+OK        GkTxTg  ←  GkTxT_g
+OK        glassnshadowsb  ←  Glass N Shadows Blue
+OK        glassnshadowsg  ←  Glass N Shadows Green
+OK        glassnshadowso  ←  Glass N Shadows Orange
+OK        glassnshadowsr  ←  Glass N Shadows Red
+OK        Glassy Blue  ←  GlassyBlue 320
+OK        GlassyChocolate  ←  Glassy Chocolate
+OK        GlassyCircuit  ←  GlassyCircuit
+OK        GlassyMulti  ←  Glassy Multi
+OK        GlassyPurple  ←  Glassy Purple
+OK        GoldRush  ←  GoldRush
+OK        goldSpark  ←  goldSpark
+OK        GoldY  ←  GoldY
+OK        Googley-Classic-Blue  ←  Googley-Classic-Blue
+OK        Googley-Classic-Clippy  ←  Googley-Classic-Clippy
+OK        Googley-Classic-Green  ←  Googley-Classic-Green
+OK        Googley-Classic-Lime  ←  Googley-Classic-Lime
+OK        Googley-Classic-Orange  ←  Googley-Classic-Orange
+OK        Googley-Classic-Scarlet  ←  Googley-Classic-Scarlet
+OK        Googley-Classic-Storm  ←  Googley-Classic-Storm
+OK        green  ←  Green
+OK        Green Quilt  ←  GreenQuilt
+OK        green_circuit  ←  Green_circuit
+OK        green_glow  ←  Green Glow
+OK        GreenOnBlack  ←  GreenOnBlack
+OK        GreenOnBlack2C  ←  GreenOnBlack
+OK        GreenOnGreen  ←  GreenOnGreen
+OK        GreenOnWhite  ←  GreenOnWhite
+OK        Greent2  ←  Greent2
+OK        GreyPod  ←  GreyPod
+OK        GreyPod2  ←  GreyPod2
+OK        GreyPod3  ←  GreyPod3
+OK        Greyt  ←  Greyt
+OK        Greyt2  ←  Greyt2
+OK        GreyT3  ←  GreyT3
+OK        GreyT4  ←  GreyT4
+OK        GreyT5  ←  GreyT5
+OK        Grn320  ←  Grn320
+OK        GrunEin  ←  GrunEin
+OK        grunge  ←  Grunge320
+OK        grunge-tz  ←  Grunge - TZ 320 Edition
+OK        HandScribbleArt320  ←  HandScribbleArt320
+OK        Hazard_Dark  ←  Hazard Dark
+OK        Hazard_Light  ←  Hazard Light
+OK        haZZard  ←  haZZard2020
+OK        haZZard2020  ←  haZZard2020
+OK        Hills  ←  Hills 4.0
+OK        Hills4  ←  Hills 4.0
+OK        HiPodDarkNotNano  ←  HiPodDarkNotNano
+OK        HiPodNextNightV6  ←  HiPodNextNightV6
+OK        HiPodNextV6  ←  HiPodNextV6
+OK        hololike  ←  HOLOlike
+OK        Horizon  ←  Horizon
+OK        Housepets  ←  Housepets! Comic Fan-theme
+OK        Hurricane  ←  Hurricane
+OK        IBLike  ←  IBLike
+OK        IBLike2  ←  IBLike2
+OK        iBox  ←  iBox
+OK        iCatcher  ←  iCatcher
+OK        iClassic  ←  iClassic
+OK        iClassic-Square  ←  iClassic Square
+OK        iClassic_Dark  ←  iClassic
+OK        iClean  ←  iClean
+OK        icsstyle  ←  icsstyle320
+OK        iDark  ←  iDark
+OK        iFLX  ←  iFLX
+OK        IL2  ←  IL2
+OK        IL2P  ←  IL2P
+OK        iLike  ←  iLike
+OK        iLike 360 Dark  ←  iLike
+OK        iMMXX  ←  iMMXX
+OK        InfoMatrix  ←  InfoMatrix-v2
+NO_MATCH  InfoMatrix_Dark
+OK        Insomnia_v2  ←  Insomnia v2
+OK        Inspiration2K11  ←  Inspiration 2K11
+OK        Interpod  ←  Interpod
+OK        Interpod 2  ←  Interpod 2
+OK        Interstellar  ←  Interstellar
+OK        iPhosha-v1.1  ←  IPhosha V1.1 320
+OK        iPod-reFresh-four  ←  iPod reFresh Four
+OK        iPod-reFresh-one  ←  iPod reFresh One
+OK        iPod-reFresh-three  ←  iPod reFresh Three
+OK        iPod-reFresh-two  ←  iPod reFresh Two
+OK        ipodmod  ←  iPodMod
+OK        ipodmod2  ←  iPodMod2
+OK        ipodmod3blk  ←  iPodMod3Blk
+OK        ipodmod3blkFixed  ←  ipodmod3blkFixed
+OK        ipodmodblk  ←  iPodMod
+OK        iPodOS  ←  iPodOS (WPS only)
+OK        iPodUbuntu  ←  iPodUbuntu
+OK        ipodWidgets  ←  ipodWidgets
+OK        iPone  ←  iPone
+OK        iRB_Classic  ←  iRB_Classic
+OK        iRB_Modern  ←  iRB_Modern
+OK        iRB_Video  ←  iRB_Video
+OK        iRetro  ←  iRetro
+OK        iris  ←  Iris
+OK        iris-dawn  ←  Iris Dawn
+OK        iris-morning  ←  Iris Morning
+OK        iris-night  ←  Iris Night
+OK        Ironcrad  ←  Ironcrad
+OK        iVideo  ←  iVideo
+OK        iVideoDark  ←  iVideoDark
+OK        jack_albumart  ←  Jack
+OK        jBox  ←  jBox
+OK        jBox_white  ←  jBox White
+NO_MATCH  jedi
+OK        Jive  ←  Jive_mono (v2) mod
+OK        Jive_mono  ←  Jive_mono
+NO_MATCH  kiss
+NO_MATCH  kissv2
+OK        KnightboxD3  ←  Knightbox D3 iPod
+OK        KratoJetVP  ←  KratoJet
+OK        kullah-fool  ←  Kullah-Fool
+OK        kyo-rocked  ←  Kyo_Rocked_320
+NO_MATCH  kyo-rocked-blue
+OK        kyo-rocked-green  ←  KyoRockedGreen
+OK        kyo-rocked-orange  ←  KyoRockedOrange
+NO_MATCH  Lavenia2
+OK        LCARS  ←  LCARS4
+OK        LCARS4  ←  LCARS4
+OK        lebellium_Samsung-like  ←  lebellium Samsung-like 320x240
+OK        LeBoillium  ←  LeBoillium_320x240
+OK        Less  ←  Less
+NO_MATCH  light_and_simple
+OK        Lightning  ←  Lightning
+OK        LightRays  ←  LightRays
+OK        LookAtMe  ←  LookAtMe
+NO_MATCH  LowerThirds.v2
+OK        MacClassic  ←  MacClassicCol
+NO_MATCH  MacClassic-Dark
+OK        MacClassicCol  ←  MacClassicCol
+OK        macLike  ←  maclike320
+OK        Magnolia  ←  Magnolia
+OK        material  ←  material_design 320x240
+OK        medieval  ←  Medieval 320x240
+OK        MetalBoxAmp  ←  MetalBoxAmp
+OK        MetalGear  ←  MetalGear320
+OK        mind  ←  mind320
+OK        minecraft-cherry  ←  Minecraft (Cherry Biome Edition)
+OK        minecraft-nether  ←  Minecraft (Nether Biome Edition)
+OK        minecraft-plains  ←  Minecraft (Plains Biome Edition)
+NO_MATCH  minimal_retro
+OK        minimal_RTCsync  ←  minimal_RTCsync
+OK        MinimalX  ←  MinimalX
+OK        MinimalY  ←  MinimalY
+OK        MiPod-art1st90  ←  MiPod-art1st90
+OK        MiPod-nfo  ←  MiPod-nfo
+OK        miXtheme  ←  miXtheme
+OK        ModernBox  ←  ModernBox
+OK        Molten Cobalt  ←  MoltenCobalt(revived)
+OK        moribund  ←  Moribund 2
+OK        moribund2  ←  Moribund 2
+OK        MOTHERBOARD  ←  MOTHERBOARD
+OK        Mountain  ←  Mountain
+OK        Mountain-Fog  ←  MountainFogV1.2-320x240
+OK        MStyle  ←  MStyle
+OK        muchinfo  ←  muchinfo
+NO_MATCH  mysansa
+OK        naranjada  ←  naranjada
+OK        Narush  ←  Narush
+OK        nClix  ←  nclix
+OK        Neon  ←  Neon
+OK        Neon2  ←  Neon2
+OK        Neon3  ←  Neon3
+OK        NeonGrey  ←  NeonGrey
+OK        NeonGrey2  ←  NeonGrey2
+OK        NeonGreyMOD  ←  NeonGreyMOD
+OK        nerdSketch  ←  nerdSketch
+OK        Nether  ←  Nether
+OK        Neu  ←  Neu320
+OK        NewCatcherBA  ←  NewCatcherBA
+OK        NewCatcherBB  ←  NewCatcherBB
+OK        NewCatcherBG  ←  NewCatcherBG
+OK        NewCatcherBlack  ←  NewCatcherBlack
+OK        NewCatcherRB  ←  NewCatcherRB
+OK        NewCatcherWB  ←  NewCatcherWB
+OK        NewCatcherWG  ←  NewCatcherWG
+OK        NewCatcherWP  ←  NewCatcherWP
+OK        NewCatcherWR  ←  NewCatcherWR
+OK        NewCatcherWT  ←  NewCatcherWT
+NO_MATCH  newClix-12-crashedMetal
+OK        newClix-13-fireShine  ←  newClix13Fireshine
+OK        newClix-14-texturedSteel  ←  newClix14TexturedSteel
+OK        newClix-15-yellowMesh  ←  newClix15yellowmesh
+OK        newClix-16-redSomething  ←  newClix16RedSomething
+OK        newClix-17-greenRings  ←  newClix17GreenRings
+OK        newClix-18-frozenGrey  ←  newClix18frozenGrey
+OK        newClix-19-blueGlass  ←  newClix19blueGlass
+OK        NewMetal3  ←  NewMetal3
+OK        NewMetal4  ←  NewMetal4
+OK        NewMetal7  ←  NewMetal7
+OK        NewMetal7G  ←  NewMetal7G
+OK        Nexus  ←  Nexus
+OK        Nightpod  ←  Nightpod
+OK        notgray  ←  (Not) Gray
+OK        Nuevo.Terminal  ←  Nuevo.Terminal
+OK        Obsede'  ←  Obsede'
+OK        Obsede' 2  ←  Obsede' 2
+OK        Obsede' minimal  ←  Obsede' minimal
+OK        OMNIBIT-X  ←  OMNIBIT-X
+NO_MATCH  ONE_BIT_B_VFD
+OK        ONE_BIT_DOJ_VFD  ←  OneBit_DOJ_VFD
+OK        ONE_BIT_GP_VFD  ←  OneBit_GP_VFD
+OK        ONE_BIT_Hal-9000_VFD  ←  OneBit_Hal-9000_VFD
+OK        ONE_BIT_OP_VFD  ←  OneBit_OP_VFD
+OK        ONE_BIT_PG_VFD  ←  OneBit_PG_VFD
+OK        ONE_BIT_PO_VFD  ←  OneBit_PO_VFD
+OK        ONE_BIT_TO_VFD  ←  OneBit_TO_VFD
+OK        One_Bit_VFD  ←  OneBit_VFD
+OK        OneBit_GEIGER  ←  OneBit_GEIGER
+OK        OneBit_iRiver  ←  OneBit_iRiver
+OK        OneBit_OLED  ←  OneBit_OLED
+OK        OneBit_RED_VFD  ←  OneBit_RED_VFD
+OK        OneBit_TRYPOD  ←  OneBit_TRYPOD
+OK        OneBit_TRYPOD_2  ←  OneBit_TRYPOD_2
+OK        OneBit_TRYPOD_ALT  ←  OneBit_TRYPOD_ALT
+OK        OneBit_VFD  ←  OneBit_VFD
+OK        OneBit_VFD2  ←  OneBit_VFD
+OK        OneBit_VFD_ALT  ←  OneBit_VFD_ALT
+OK        OneBitMono  ←  OneBit_Mono
+OK        OneBitMono2  ←  OneBitMono_2
+OK        ONI  ←  Oni
+OK        OP_1  ←  OP_1
+OK        OptimalInfo  ←  OptimalInfo
+OK        orange_glow_v2  ←  OrangeGlowV2
+OK        OrangeOnBlack  ←  OrangeOnBlack
+OK        Orbit  ←  Orbit
+OK        Origami  ←  Origami
+OK        OSSA  ←  OSSA
+OK        peakcolour  ←  Peakcolour
+OK        Pen&Paper_plus  ←  Pen&Paper_Plus
+OK        photoSkins-bass  ←  photoSkins-bass
+OK        photoSkins-blue  ←  photoSkins-blue
+OK        photoSkins-blue2  ←  photoSkins-blue2
+OK        photoSkins-blue3  ←  photoSkins-blue3
+OK        photoSkins-circuit  ←  photoSkins-circuit
+OK        photoSkins-green  ←  photoSkins-green
+OK        photoSkins-grey  ←  photoSkins-grey
+OK        photoSkins-orange  ←  photoSkins-orange
+OK        photoSkins-red  ←  photoSkins-red
+OK        photoSkins-redVinyl  ←  photoSkins-redVinyl
+OK        photoSkins-road  ←  photoSkins-road
+OK        photoSkins-tiger  ←  photoSkins-tiger
+OK        photoSkins-vinyl  ←  photoSkins-vinyl
+OK        photoSkins-yellow  ←  photoSkins-yellow
+OK        PI3  ←  PI3
+OK        PI5  ←  PI5
+OK        Pictures  ←  Pictures
+OK        pink_petal  ←  pink_petal
+OK        Pixel_Computer  ←  Pixel Computer
+OK        pixelsky  ←  pixelsky
+OK        Plain&Simple  ←  PlainSimple
+OK        Planet  ←  Planet
+OK        plans  ←  plans
+OK        Plastic  ←  Plastic
+OK        poanyc_blue  ←  poanyc_blue
+OK        PodBlue  ←  PodBlue
+OK        PodcastInfo  ←  PodcastInfoTheme
+OK        PodOne  ←  PodOne
+OK        PodTwo  ←  PodTwo
+OK        poppet  ←  poppet
+OK        poppetaa  ←  poppetaa
+OK        prepod  ←  prepod
+OK        Pro  ←  Pro320
+OK        Pulse50  ←  Pulse50_320
+OK        purple_glow_v3  ←  Purple_Glow_V3
+NO_MATCH  PUTC
+OK        radius-dark  ←  Radius - Dark
+OK        radius-light  ←  Radius - Light
+OK        Rainbow_Icons  ←  Rainbow Icons
+OK        RatPod  ←  RatPod
+OK        rayboradio_OB  ←  rayboradio_OB
+OK        RBx  ←  RBx
+OK        RBxb  ←  RBxB
+OK        ReBalanced  ←  ReBalanced320
+OK        RED  ←  Redt
+OK        Red Quilt  ←  RedQuilt320
+OK        red_glow_v3  ←  Red_Glow_V3
+OK        red_leaves  ←  red_leaves
+OK        RedBox  ←  RedBox 2.0 - Ultimate Player
+OK        Redline320  ←  Redline
+OK        RedOnWhite  ←  RedOnWhite
+OK        Redt  ←  Redt
+OK        redux  ←  redux
+OK        redux-m3k  ←  redux
+OK        ReduxReduxBlue  ←  ReduxReduxBlue
+OK        ReduxReduxColour  ←  ReduxReduxColour
+OK        ReduxReduxGreen  ←  ReduxReduxGreen
+OK        ReduxReduxGreen2  ←  ReduxReduxGreen2
+OK        ReduxReduxOrange  ←  ReduxReduxOrange
+OK        ReduxReduxOrange2  ←  ReduxReduxOrange
+OK        retroTape  ←  retroTape
+OK        retroTapeFixed  ←  retroTapeFixed
+OK        revel  ←  revel
+OK        Rhombic-Gold  ←  Rhombic-Gold
+OK        Rhombic-Green  ←  Rhombic-Green
+OK        Rhombic-Red  ←  Rhombic-Red
+OK        Road  ←  Road
+OK        Rock_Beats  ←  Rock Beats
+OK        rockblack  ←  Rockblack
+OK        Rockbox Modern  ←  Rockbox Modern
+NO_MATCH  rockbox_d3
+NO_MATCH  rockbox_d3G
+OK        Rockboxed  ←  Rockboxed
+OK        Rockboxed_plus  ←  Rockboxed_plus
+OK        RockboxPlay  ←  RockboxPlay
+OK        RockDSi  ←  RockDSi
+OK        Rocker_Alt  ←  Rocker_Alt
+OK        RockFlow  ←  Rockflow
+OK        rockit-lb  ←  rockit-lb
+OK        Rockster  ←  Rockster320
+NO_MATCH  RocksterBlue
+NO_MATCH  RocksterGreen
+OK        Romanetto  ←  Romanetto Red
+NO_MATCH  Romanettog
+OK        Romanettor  ←  Romanetto Red
+OK        rust  ←  Rust
+OK        Satellite  ←  Satellite
+OK        scenicpod  ←  scenicpod
+OK        SeaSky  ←  SeaSky
+OK        seek_n_destroy_modified  ←  Seek_n_Destroy_modified_modified
+NO_MATCH  SentinelAA
+OK        ShadesOfBlack  ←  Shades Of Black 320
+OK        ShadowNova  ←  Shadownova320
+OK        silverblue  ←  SilverBlue
+OK        silvergreen320B  ←  SilverGreen320
+OK        silverorange320  ←  SilverOrange320
+OK        silverpurple320  ←  SilverPurple320
+OK        sILVERwABBIE  ←  SilverWabbie320
+NO_MATCH  SIMPLE-D2P
+OK        Simple_Blue  ←  Simple_Blue
+OK        simplex  ←  Simplex
+OK        simply_green  ←  Simply Green
+OK        SKIDMARK  ←  SKIDMARK
+OK        Sky  ←  Sky
+OK        slant  ←  slant reborn
+OK        Slatey  ←  Slatey
+OK        Slatey2  ←  Slatey2
+OK        Slatey3  ←  Slatey3
+OK        Slatey4  ←  Slatey4
+OK        Slatey5  ←  Slatey5
+OK        SlateyPod  ←  SlateyPod
+OK        SlateyPod2  ←  SlateyPod2
+OK        SlateyPod3  ←  SlateyPod3
+OK        SlateyPod4  ←  SlateyPod4
+OK        SlateyPod5  ←  SlateyPod5
+OK        slick_bushfire  ←  Slick Bushfire
+OK        slick_letitblue  ←  Slick - Let It Blue
+OK        Sliders  ←  Sliders
+OK        SlidersInv  ←  SlidersInv
+OK        smart  ←  SMART 320x240
+OK        smartie2  ←  Smartie2
+OK        smooth  ←  Smooth
+OK        smooth2  ←  Smooth2
+OK        Snappy  ←  Snappy
+OK        SNARTX  ←  SNARTX
+OK        SNARTY  ←  SNARTY
+OK        SNARTYGREY  ←  SNARTY
+OK        SNARTYINTER  ←  SnartyInter
+OK        SnartyJPMod  ←  SNARTY
+OK        SNARTYMONO  ←  SNARTYMONO
+OK        SNARTYNEON  ←  SNARTYNEON
+NO_MATCH  SNAZx90
+OK        SNAZZ  ←  SNAZZ
+OK        SNAZZ2  ←  SNAZZ2
+OK        SNAZZ3  ←  SNAZZ3
+OK        SNAZZ3_i18n  ←  SNAZZ3
+OK        SNAZZA  ←  SNAZZA
+OK        SNAZZPKT  ←  SNAZZPKT
+OK        SNAZZY  ←  SNAZZY
+OK        snespod  ←  SNESPOD
+NO_MATCH  Snowoasis_Y1
+NO_MATCH  Snowoasis_Y1_DARK
+NO_MATCH  Snowoasis_Y1_Sports
+OK        softblue  ←  Soft Blue
+OK        SpartanBlack  ←  SpartanBlack
+OK        SPAZZ  ←  SPAZZ
+OK        Spectrum320  ←  Spectrum320
+OK        sport_x3  ←  Sport_X320
+OK        Starfield  ←  Starfield320
+OK        StoneX  ←  StoneX
+OK        StoneY  ←  StoneY
+OK        strict_fuze  ←  Strict_Fuze 320
+OK        styleblue  ←  styleblue320
+OK        Sudan  ←  Sudan For 3.13
+OK        sugarblue  ←  Sugarblue320
+OK        sugaryellow  ←  Sugaryellow320
+OK        Symmetry  ←  Symmetry
+OK        tapedeck  ←  Tape_Deck
+OK        Tenebre  ←  Tenebre
+OK        teppop  ←  teppop
+OK        teppopaa  ←  teppopaa
+OK        terminal  ←  Terminal
+OK        TerminalTwo  ←  TerminalTwo
+OK        the-letter  ←  The Letter
+OK        TheDevice  ←  TheDevice
+OK        Theme X-AA  ←  ThemeX
+OK        ThemeThree  ←  ThemeThree
+OK        themify  ←  Themify
+OK        Themify_2  ←  Themify
+OK        ThinBasic  ←  Thin Basic - iPod Video
+OK        tokyo_subway  ←  Tokyo Subway
+OK        Tubes  ←  Tubes
+OK        TwoForty  ←  TwoForty
+OK        TwoForty2  ←  TwoForty2
+OK        TwoForty2a  ←  TwoForty2a
+OK        TwoForty3  ←  TwoForty3
+OK        TwoForty4  ←  TwoForty4
+OK        Ultima  ←  Ultima
+OK        UniCatcher  ←  UniCatcher
+OK        Vaders  ←  Vaders
+OK        VerginaSun  ←  Vergina_Sun
+OK        Vintage_Cassette  ←  Vintage Cassette
+OK        Walkman_Sports  ←  Walkman Sports
+OK        water-paper  ←  water_paper
+OK        wavy  ←  wavy
+NO_MATCH  white ice 2
+OK        WhiteAndGrey  ←  WhiteAndGrey
+OK        whiteyv2  ←  Whiteyv2
+OK        Widenight  ←  Widenight
+OK        Widepod  ←  Widepod
+OK        Widepod 2  ←  Widepod 2
+OK        Widescreen  ←  Widescreen
+OK        Wii_menu  ←  Wii_menu
+OK        win95  ←  win95
+OK        win95_wide  ←  win95_wide_edition
+OK        Winterdark  ←  Winterdark
+OK        Wisp  ←  Wisp320
+OK        wmp11  ←  WMP11
+OK        Woods  ←  Woods
+OK        x8-2  ←  x8-2
+OK        xhibition  ←  xhibition
+OK        XL  ←  XL Green
+OK        XLblue  ←  XL blue 320x240 version
+NO_MATCH  XLRed
+OK        XP  ←  XP
+OK        xplorr  ←  XPloRR
+OK        yellow_maple  ←  yellow_maple
+OK        yellow_rose  ←  yellow_rose
+OK        YourChoice  ←  YourChoice
+OK        zezayer  ←  zezayer
