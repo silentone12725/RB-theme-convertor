@@ -15,3 +15,8 @@ wps_screenshots/
 # Local secrets and logs
 .env
 
+
+# Downloaded 320x240 source themes (re-fetch with scrape_and_convert.py)
+y1_themes/zips/
+y1_themes/converted/
+safe_themes/
