@@ -61,7 +61,7 @@ Every theme is the work of its original author (credited per family below) and w
 
 Of the 472 glitch-free theme configs, 339 state a licence in the header (249 CC BY-SA, 14 CC BY-NC, 11 CC BY, 4 GPL, 61 worded unclearly) and 133 state none in the file, so check those on the theme's page on themes.rockbox.org. The per-theme result is in [`THEME_LICENSES.csv`](THEME_LICENSES.csv).
 
-Rescaled themes are adaptations. Keep the author credit, say that they were resized to 480x360, and share them under the same licence; do not use the CC BY-NC ones commercially. The converter code does not have a licence file yet.
+Rescaled themes are adaptations. Keep the author credit, say that they were resized to 480x360, and share them under the same licence; do not use the CC BY-NC ones commercially. The converter code (the Python scripts, API and GUI) is released under the [MIT licence](LICENSE). That licence does not cover the themes, which stay under their authors' licences. The idea of scaling icons of 32 px or less with nearest-neighbour resampling also appears in thinkVHS's separate "Rockbox Theme Rescaler" script.
 
 ---
 
