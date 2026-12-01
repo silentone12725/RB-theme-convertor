@@ -12,7 +12,7 @@ warnings.filterwarnings("ignore")
 import sim_control as sc
 
 THEME_DIR = sc.SIM_WORKDIR / "simdisk" / ".rockbox" / "themes"
-OUT_DIR   = Path("/home/daksh/Git Projects/RB-theme-convertor/wps_screenshots")
+OUT_DIR   = Path(__file__).resolve().parent.parent / "wps_screenshots"
 LOG_FILE  = OUT_DIR / "batch.log"
 
 OUT_DIR.mkdir(parents=True, exist_ok=True)

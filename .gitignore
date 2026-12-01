@@ -8,3 +8,10 @@ venv/
 
 # Local/generated source data
 sources/
+
+# Screenshots captured by the simulator batch runner
+wps_screenshots/
+
+# Local secrets and logs
+.env
+

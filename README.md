@@ -13,8 +13,59 @@ Themes were automatically rescaled using the bundled [Theme Rescaler](rb_theme_c
 
 ---
 
+## Using the themes
+
+1. Pick a theme from the catalogue below. Ready-to-use zips are in `safe_themes/`; every converted theme is in `y1_themes/`.
+2. Extract the theme zip at the root of the player's storage so its `.rockbox/` folders merge with the existing ones.
+3. On the player, open **Settings -> Theme Settings -> Browse Themes** and select it.
+
+## Converting a theme yourself
+
+The converter rescales skin files (`.wps`, `.rwps`, `.sbs`, `.rsbs`, `.fms`, `.rfms`), their `.bmp` and `.png` images and the paths in the theme `.cfg`. Defaults are 320x240 in, 480x360 out; small icons use nearest-neighbour scaling so they stay sharp.
+
+```bash
+pip install -r requirements.txt
+```
+
+| Tool | How to run | What it does |
+|---|---|---|
+| API server | `uvicorn rb_theme_converter_api:app --port 8000` | Web UI at `/ui`; `POST /convert` (theme zip in, converted zip out), `POST /validate`, `GET /presets`, `GET /cfg-defaults`; Swagger docs at `/docs` |
+| Desktop GUI | `python rb_theme_converter_gui.py` | Single-file tkinter app with the same engine |
+| Batch scraper | `python scrape_and_convert.py --limit 20 --workers 2 --skip-existing` | Finds 320x240 themes on themes.rockbox.org, downloads and converts them, validates the output, writes `report.json` and `report.html`. Keep the worker count low and respect the site. |
+
+The engine is copied into both the GUI and the API file, and `scrape_and_convert.py` loads it from the GUI file, so a fix in one must be mirrored in the others.
+
+## Checking the results
+
+- `simulator/sim_control.py` drives a Rockbox simulator build (set `ROCKBOX_SIM_BINARY` to the `rockboxui` path; it needs `ydotool` and X11/XWayland) and `simulator/run_batch.py` takes a while-playing-screen screenshot of every theme into `wps_screenshots/`.
+- `compare/compare_gui.py` shows each simulator screenshot beside the original reference in `compare/ref_screenshots/`, with an edge-map similarity score. Press `F` to flag a layout mismatch, `U` to flag a UI issue.
+- The flagged themes are listed in `compare/flagged_themes.txt`. The "safe" themes are the ones that came through this comparison without being flagged.
+
+## Repository layout
+
+```
+rb_theme_converter_api.py   FastAPI server and web UI
+rb_theme_converter_gui.py   tkinter GUI (engine lives here)
+scrape_and_convert.py       scrape + batch convert
+simulator/                  Rockbox simulator control and screenshot batch
+compare/                    comparison tool, reference screenshots, flags
+y1_themes/                  all converted themes
+safe_themes/                themes that passed the comparison
+sources/                    local source downloads (git-ignored)
+```
+
+## Credits and licensing
+
+These themes are the work of their original authors, credited per family below, and are rescaled here for personal use on the Shanling Y1. Before redistributing a theme, check its page on themes.rockbox.org for the author's licence. The converter code does not have a licence file yet.
+
+---
+
 ## Contents
 
+- [Using the themes](#using-the-themes)
+- [Converting a theme yourself](#converting-a-theme-yourself)
+- [Checking the results](#checking-the-results)
+- [Credits and licensing](#credits-and-licensing)
 - [Theme Families](#theme-families)
 - [Standalone Themes](#standalone-themes)
 - [✅ Safe Themes](#-safe-themes)

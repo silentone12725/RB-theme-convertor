@@ -1,0 +1,12 @@
+# Converter engine, API server and GUI
+Pillow
+fastapi
+uvicorn
+python-multipart
+# Batch scraper (scrape_and_convert.py)
+requests
+beautifulsoup4
+# Comparison tool and simulator control
+numpy
+python-xlib
+# The GUI also needs tkinter (Arch: sudo pacman -S tk)

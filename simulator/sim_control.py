@@ -53,7 +53,7 @@ pyautogui.FAILSAFE = False
 
 # ── configuration ─────────────────────────────────────────────────────────────
 
-SIM_BINARY   = Path("/home/daksh/rockbox-y1-sim/build-sim/rockboxui")
+SIM_BINARY   = Path(os.environ.get("ROCKBOX_SIM_BINARY", Path.home() / "rockbox-y1-sim" / "build-sim" / "rockboxui"))
 SIM_WORKDIR  = SIM_BINARY.parent
 DISPLAY_NAME = ":0"
 WINDOW_NAME  = "iPod 6G"   # window title the simulator creates

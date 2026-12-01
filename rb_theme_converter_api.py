@@ -982,25 +982,3 @@ if __name__ == "__main__":
         reload  = args.reload,
         workers = args.workers,
     )
-
-
-# ══════════════════════════════════════════════════════════════════════════════
-# CLI entry point
-# ══════════════════════════════════════════════════════════════════════════════
-
-if __name__ == "__main__":
-    import argparse
-    parser = argparse.ArgumentParser(description="Rockbox Theme Converter API")
-    parser.add_argument("--host", default="0.0.0.0")
-    parser.add_argument("--port", type=int, default=8000)
-    parser.add_argument("--reload", action="store_true")
-    parser.add_argument("--workers", type=int, default=1)
-    args = parser.parse_args()
-
-    uvicorn.run(
-        "rb_theme_converter_api:app",
-        host    = args.host,
-        port    = args.port,
-        reload  = args.reload,
-        workers = args.workers,
-    )
