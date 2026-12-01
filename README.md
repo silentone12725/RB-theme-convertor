@@ -10,6 +10,8 @@ Themes were automatically rescaled using the bundled [Theme Rescaler](rb_theme_c
 | Flagged for layout or rendering glitches | 236 (in `compare/flagged_themes.txt`) |
 | ✅ Glitch-free set (theme configs in the release) | 472 |
 
+> **Verification limit:** the converted themes were checked only through screenshots of the **now-playing music screen** (the while-playing screen). The rest of the interface (menus, file browser, settings and so on) was not checked and may look different or glitchy.
+
 ---
 
 ## Using the themes
@@ -38,6 +40,7 @@ The engine is copied into both the GUI and the API file, and `scrape_and_convert
 
 - `simulator/sim_control.py` drives a Rockbox simulator build (set `ROCKBOX_SIM_BINARY` to the `rockboxui` path; it needs `ydotool` and X11/XWayland) and `simulator/run_batch.py` takes a while-playing-screen screenshot of every theme into `wps_screenshots/`.
 - `compare/compare_gui.py` shows each simulator screenshot beside the original reference in `compare/ref_screenshots/`, with an edge-map similarity score. Press `F` to flag a layout mismatch, `U` to flag a UI issue.
+- Only the now-playing screen is compared. Menus, the file browser and other screens were not checked, so they may differ.
 - The flagged themes are listed in `compare/flagged_themes.txt`. The "safe" themes are the ones that came through this comparison without being flagged.
 
 ## Repository layout
