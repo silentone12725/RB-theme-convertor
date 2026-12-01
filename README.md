@@ -5,17 +5,16 @@ Themes were automatically rescaled using the bundled [Theme Rescaler](rb_theme_c
 
 | | |
 |---|---|
-| Theme families | 82 |
-| Themes in a family | 423 |
-| Standalone themes | 306 |
-| ✅ Safe (verified) themes | 472 |
-| Total | 729 |
+| Converted successfully | 743 |
+| Catalogued below (families + standalone) | 729 (423 in 82 families, 306 standalone) |
+| Flagged for layout or rendering glitches | 236 (in `compare/flagged_themes.txt`) |
+| ✅ Glitch-free set (theme configs in the release) | 472 |
 
 ---
 
 ## Using the themes
 
-1. Pick a theme from the catalogue below. Ready-to-use zips are in `safe_themes/`; every converted theme is in `y1_themes/`.
+1. Pick a theme from the catalogue below and download the archives from the [latest release](../../releases/latest): `safe_themes.tar` (743 theme zips plus 472 configs for the glitch-free set) and `y1_themes_converted.tar` (every converted theme, named by Rockbox theme id).
 2. Extract the theme zip at the root of the player's storage so its `.rockbox/` folders merge with the existing ones.
 3. On the player, open **Settings -> Theme Settings -> Browse Themes** and select it.
 
@@ -49,14 +48,17 @@ rb_theme_converter_gui.py   tkinter GUI (engine lives here)
 scrape_and_convert.py       scrape + batch convert
 simulator/                  Rockbox simulator control and screenshot batch
 compare/                    comparison tool, reference screenshots, flags
-y1_themes/                  all converted themes
-safe_themes/                themes that passed the comparison
+report: y1_themes/report.json lists all 743 conversions; the zips are release downloads, not in git
 sources/                    local source downloads (git-ignored)
 ```
 
 ## Credits and licensing
 
-These themes are the work of their original authors, credited per family below, and are rescaled here for personal use on the Shanling Y1. Before redistributing a theme, check its page on themes.rockbox.org for the author's licence. The converter code does not have a licence file yet.
+Every theme is the work of its original author (credited per family below) and was rescaled here for the Shanling Y1. The Rockbox theme guidelines require that themes on themes.rockbox.org carry a clear licence that lets Rockbox redistribute them, ideally CC BY-SA.
+
+Of the 472 glitch-free theme configs, 339 state a licence in the header (249 CC BY-SA, 14 CC BY-NC, 11 CC BY, 4 GPL, 61 worded unclearly) and 133 state none in the file, so check those on the theme's page on themes.rockbox.org. The per-theme result is in [`THEME_LICENSES.csv`](THEME_LICENSES.csv).
+
+Rescaled themes are adaptations. Keep the author credit, say that they were resized to 480x360, and share them under the same licence; do not use the CC BY-NC ones commercially. The converter code does not have a licence file yet.
 
 ---
 
